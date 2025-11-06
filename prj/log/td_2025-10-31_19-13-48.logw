@@ -1,0 +1,78 @@
+============================================================
+   Tang Dynasty, V6.2.168116
+   Copyright (c) 2012-2025 Anlogic Inc.
+   Executable = D:/FPGAgame/TD/bin/td.exe
+   Built at =   16:32:07 Jun 12 2025
+   Run by =     ∑Á“∂√˘¿»
+   Run Date =   Fri Oct 31 19:13:48 2025
+
+   Run on =     LAPTOP-9N835A9K
+============================================================
+USR-6029 WARNING: Database of an earlier version is imported, the hierarchy info import is skipped.
+PRJ-6608 WARNING: Fail to open file D:/FPGAgame/Project/Sum/Test-3/Test-3/prj/test_Runs/phy_1/.bitgen_param.f
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+HDL-5372 WARNING: redeclaration of ANSI port 'sample_count' is not allowed in TOP.v(32)
+HDL-5372 WARNING: redeclaration of ANSI port 'trigger_output' is not allowed in TOP.v(38)
+HDL-5007 WARNING: /* is inside a comment in AD9248.v(67)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5333 WARNING: data object 'char_rom' is already declared in VGA_xian5.v(138)
+HDL-5007 WARNING: second declaration of 'char_rom' is ignored in VGA_xian5.v(138)
+PRJ-5303 WARNING: Run phy_1 failed.
+HDL-8007 ERROR: syntax error near ')' in TOP.v(26)
+HDL-5007 WARNING: /* is inside a comment in AD9248.v(67)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5333 WARNING: data object 'char_rom' is already declared in VGA_xian5.v(138)
+HDL-5007 WARNING: second declaration of 'char_rom' is ignored in VGA_xian5.v(138)
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+HDL-5007 WARNING: /* is inside a comment in AD9248.v(67)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5333 WARNING: data object 'char_rom' is already declared in VGA_xian5.v(138)
+HDL-5007 WARNING: second declaration of 'char_rom' is ignored in VGA_xian5.v(138)
+HDL-5007 WARNING: /* is inside a comment in AD9248.v(67)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5333 WARNING: data object 'char_rom' is already declared in VGA_xian5.v(138)
+HDL-5007 WARNING: second declaration of 'char_rom' is ignored in VGA_xian5.v(138)
+HDL-5007 WARNING: /* is inside a comment in AD9248.v(67)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5333 WARNING: data object 'char_rom' is already declared in VGA_xian5.v(138)
+HDL-5007 WARNING: second declaration of 'char_rom' is ignored in VGA_xian5.v(138)
+HDL-5007 WARNING: /* is inside a comment in AD9248.v(67)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5333 WARNING: data object 'char_rom' is already declared in VGA_xian5.v(138)
+HDL-5007 WARNING: second declaration of 'char_rom' is ignored in VGA_xian5.v(138)
+HDL-5007 WARNING: /* is inside a comment in AD9248.v(67)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5333 WARNING: data object 'char_rom' is already declared in VGA_xian5.v(138)
+HDL-5007 WARNING: second declaration of 'char_rom' is ignored in VGA_xian5.v(138)
+HDL-7201 CRITICAL-WARNING: overwrite current module 'uart_rx' in DAC/uart_rx.v(1)
+HDL-7307 CRITICAL-WARNING: previous definition of design element module 'uart_rx' is here. This is because multiple modules(values) with the same name are defined. Please consider rewriting code in uart_rx.v(1)
+HDL-8007 ERROR: module 'uart_rx' does not have a parameter named UART_BPS. Modify the design by referring to the parameter defined by the module, or contact customer service for help in TOP.v(210)
+HDL-8007 ERROR: module 'uart_rx' does not have a parameter named CLK_FREQ. Modify the design by referring to the parameter defined by the module, or contact customer service for help in TOP.v(211)
+HDL-8007 ERROR: cannot find port 'sys_clk' on this module in TOP.v(215)
+HDL-8007 ERROR: cannot find port 'sys_rst_n' on this module in TOP.v(216)
+HDL-8007 ERROR: cannot find port 'rx' on this module in TOP.v(217)
+HDL-8007 ERROR: cannot find port 'po_data' on this module in TOP.v(219)
+HDL-8007 ERROR: cannot find port 'po_flag' on this module in TOP.v(220)
+HDL-8007 ERROR: syntax error near 'output' in TOP.v(25)
+HDL-8007 ERROR: Verilog 2000 keyword 'output' used in incorrect context in TOP.v(25)
+HDL-5007 WARNING: /* is inside a comment in AD9248.v(67)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5333 WARNING: data object 'char_rom' is already declared in VGA_xian5.v(138)
+HDL-5007 WARNING: second declaration of 'char_rom' is ignored in VGA_xian5.v(138)
+HDL-7201 CRITICAL-WARNING: overwrite current module 'uart_rx' in DAC/uart_rx.v(1)
+HDL-7307 CRITICAL-WARNING: previous definition of design element module 'uart_rx' is here. This is because multiple modules(values) with the same name are defined. Please consider rewriting code in uart_rx.v(1)
+HDL-5007 WARNING: /* is inside a comment in AD9248.v(67)
+HDL-8007 ERROR: syntax error near '/' in AD9248.v(94)
+HDL-8007 ERROR: ignore module module due to previous errors in AD9248.v(1)
+HDL-5007 WARNING: /* is inside a comment in AD9248.v(67)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5333 WARNING: data object 'char_rom' is already declared in VGA_xian5.v(138)
+HDL-5007 WARNING: second declaration of 'char_rom' is ignored in VGA_xian5.v(138)
+HDL-7201 CRITICAL-WARNING: overwrite current module 'uart_rx' in DAC/uart_rx.v(1)
+HDL-7307 CRITICAL-WARNING: previous definition of design element module 'uart_rx' is here. This is because multiple modules(values) with the same name are defined. Please consider rewriting code in uart_rx.v(1)
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run syn_1 failed.
+PRJ-5303 WARNING: Run phy_1 failed.
+GUI-5005 WARNING: Unknown file icon ...

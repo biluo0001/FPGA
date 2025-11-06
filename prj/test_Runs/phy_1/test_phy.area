@@ -1,0 +1,147 @@
+standard
+***Report Model: TOP Device: EG4S20BG256***
+
+IO Statistics
+#IO                        59
+  #input                   27
+  #output                  32
+  #inout                    0
+
+Utilization Statistics
+#lut                    19158   out of  19600   97.74%
+#reg                     1208   out of  19600    6.16%
+#le                     19321
+  #lut only             18113   out of  19321   93.75%
+  #reg only               163   out of  19321    0.84%
+  #lut&reg               1045   out of  19321    5.41%
+#dsp                        6   out of     29   20.69%
+#bram                      18   out of     64   28.12%
+  #bram9k                  18
+  #fifo9k                   0
+#bram32k                    0   out of     16    0.00%
+#pad                       59   out of    188   31.38%
+  #ireg                    16
+  #oreg                    15
+  #treg                     0
+#pll                        2   out of      4   50.00%
+#gclk                       7   out of     16   43.75%
+
+Clock Resource Statistics
+Index     ClockNet                              Type               DriverType         Driver                                               Fanout
+#1        clk_gen_inst1/clk0_buf                GCLK               pll                clk_gen_inst1/pll_inst.clkc0                         1258
+#2        Adc_Clk_A_dup_1                       GCLK               io                 sys_clk_syn_1.di                                     303
+#3        U_DAC/Clk_180M                        GCLK               pll                U_DAC/My_PLL0/pll_inst.clkc1                         218
+#4        U_DAC/u_Fre_ControlWord/Sum_Ctrl_n    GCLK               lslice             U_DAC/u_Fre_ControlWord/Sum_Ctrl_n_syn_7.f1          39
+#5        U_DAC/u_Translation/Sum_Ctrl_n        GCLK               lslice             U_DAC/u_Sel_WaveType/Dac_Data_Reg_b[0]_syn_166.f0    5
+#6        U_DAC/u_Sel_WaveType/Sum_ctrl2_n      GCLK               lslice             U_DAC/u_Sel_WaveType/Sum_ctrl2_n_syn_7.f1            3
+#7        U_DAC/u_Sel_WaveType/Sum_ctrl1_n      GCLK               lslice             U_DAC/u_Sel_WaveType/Sum_ctrl1_n_syn_7.f1            2
+#8        key1_dup_1                            GCLK               io                 key1_syn_2.di                                        2
+#9        U_DAC/My_PLL0/clk0_buf                GCLK               pll                U_DAC/My_PLL0/pll_inst.clkc0                         0
+
+
+Detailed IO Report
+
+      Name        Direction    Location    IOStandard    DriveStrength    PullType    PackReg  
+   Adc_In[13]       INPUT        R16        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[12]       INPUT        R15        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[11]       INPUT        P16        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[10]       INPUT        P15        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[9]        INPUT        N16        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[8]        INPUT        N14        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[7]        INPUT        M15        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[6]        INPUT        L16        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[5]        INPUT        K16        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[4]        INPUT        M16        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[3]        INPUT        H15        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[2]        INPUT        H16        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[1]        INPUT        K15        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[0]        INPUT        J16        LVCMOS25          N/A          PULLUP      IREG    
+    Key_Amp         INPUT         B1        LVCMOS25          N/A          PULLUP      NONE    
+    Key_Fre         INPUT         A2        LVCMOS25          N/A          PULLUP      NONE    
+   Key_Trans        INPUT         C1        LVCMOS25          N/A          PULLUP      NONE    
+    Key_Wave        INPUT         B2        LVCMOS25          N/A          PULLUP      NONE    
+     Otr_A          INPUT        R14        LVCMOS25          N/A          PULLUP      NONE    
+     Otr_B          INPUT        G16        LVCMOS25          N/A          PULLUP      NONE    
+    Switch1         INPUT         C7        LVCMOS25          N/A          PULLUP      NONE    
+    Switch2         INPUT         C6        LVCMOS25          N/A          PULLUP      NONE    
+    Uart_Key        INPUT         P4        LVCMOS25          N/A          PULLUP      IREG    
+    Wifi_Key        INPUT         N3        LVCMOS25          N/A          PULLUP      IREG    
+      key1          INPUT         C5        LVCMOS25          N/A          PULLUP      NONE    
+    sys_clk         INPUT         R7        LVCMOS25          N/A          PULLUP      NONE    
+   sys_rst_n        INPUT         C8        LVCMOS25          N/A          PULLUP      NONE    
+   Adc_Clk_A       OUTPUT        T15        LVCMOS25           8            NONE       NONE    
+   Adc_Clk_B       OUTPUT        G14        LVCMOS25           8            NONE       NONE    
+    Dac_Clk        OUTPUT        G11        LVCMOS25           8            NONE       NONE    
+  Dac_Data[13]     OUTPUT        G12        LVCMOS25           8            NONE       OREG    
+  Dac_Data[12]     OUTPUT        F13        LVCMOS25           8            NONE       OREG    
+  Dac_Data[11]     OUTPUT        H13        LVCMOS25           8            NONE       OREG    
+  Dac_Data[10]     OUTPUT        H14        LVCMOS25           8            NONE       OREG    
+  Dac_Data[9]      OUTPUT        J14        LVCMOS25           8            NONE       OREG    
+  Dac_Data[8]      OUTPUT        J13        LVCMOS25           8            NONE       OREG    
+  Dac_Data[7]      OUTPUT        K12        LVCMOS25           8            NONE       OREG    
+  Dac_Data[6]      OUTPUT        L14        LVCMOS25           8            NONE       OREG    
+  Dac_Data[5]      OUTPUT        M14        LVCMOS25           8            NONE       OREG    
+  Dac_Data[4]      OUTPUT        P11        LVCMOS25           8            NONE       OREG    
+  Dac_Data[3]      OUTPUT        L10        LVCMOS25           8            NONE       OREG    
+  Dac_Data[2]      OUTPUT        M10        LVCMOS25           8            NONE       OREG    
+  Dac_Data[1]      OUTPUT        D16        LVCMOS25           8            NONE       OREG    
+  Dac_Data[0]      OUTPUT        E15        LVCMOS25           8            NONE       OREG    
+   Uart_Wifi       OUTPUT         N4        LVCMOS25           8            NONE       OREG    
+     hsync         OUTPUT         E7        LVCMOS25           8            NONE       NONE    
+  vga_rgb[11]      OUTPUT        E13        LVCMOS25           8            NONE       NONE    
+  vga_rgb[10]      OUTPUT         L8        LVCMOS25           8            NONE       NONE    
+   vga_rgb[9]      OUTPUT         L7        LVCMOS25           8            NONE       NONE    
+   vga_rgb[8]      OUTPUT         R5        LVCMOS25           8            NONE       NONE    
+   vga_rgb[7]      OUTPUT         N6        LVCMOS25           8            NONE       NONE    
+   vga_rgb[6]      OUTPUT         N5        LVCMOS25           8            NONE       NONE    
+   vga_rgb[5]      OUTPUT         P5        LVCMOS25           8            NONE       NONE    
+   vga_rgb[4]      OUTPUT         T5        LVCMOS25           8            NONE       NONE    
+   vga_rgb[3]      OUTPUT         D5        LVCMOS25           8            NONE       NONE    
+   vga_rgb[2]      OUTPUT         D6        LVCMOS25           8            NONE       NONE    
+   vga_rgb[1]      OUTPUT         E6        LVCMOS25           8            NONE       NONE    
+   vga_rgb[0]      OUTPUT         F6        LVCMOS25           8            NONE       NONE    
+     vsync         OUTPUT         F7        LVCMOS25           8            NONE       NONE    
+
+Report Hierarchy Area:
++--------------------------------------------------------------------------------------------+
+|Instance              |Module          |le     |lut     |ripple  |seq     |bram    |dsp     |
++--------------------------------------------------------------------------------------------+
+|top                   |TOP             |19321  |15933   |3225    |1239    |18      |6       |
+|  MIN_MAX_inst        |MIN_MAX         |100    |63      |26      |60      |0       |0       |
+|  U_DAC               |DAC904          |1670   |1052    |476     |542     |7       |2       |
+|    My_PLL0           |PLL0            |1      |1       |0       |0       |0       |0       |
+|    Voice_Uart_key    |uart_rx         |71     |66      |5       |35      |0       |0       |
+|    Wifi_Uart_key     |uart_rx         |51     |46      |5       |42      |0       |0       |
+|    u_Fre_ControlWord |Fre_ControlWord |626    |382     |229     |115     |0       |0       |
+|      u_Key_Delay     |Key_Delay       |157    |90      |52      |56      |0       |0       |
+|    u_ROM_Addr_Add    |ROM_Addr_Add    |78     |25      |15      |50      |0       |0       |
+|    u_Rom_SineData    |Rom_SineData    |0      |0       |0       |0       |7       |0       |
+|    u_Sel_WaveType    |Sel_WaveType    |431    |268     |117     |151     |0       |2       |
+|      u_Key_Delay     |Key_Delay       |158    |70      |52      |57      |0       |0       |
+|      u_Key_Delay_Amp |Key_Delay       |146    |84      |52      |47      |0       |0       |
+|    u_Translation     |Translation     |214    |101     |70      |76      |0       |0       |
+|      u_Key_Delay     |Key_Delay       |158    |63      |52      |58      |0       |0       |
+|    u_Wifi_Init       |Wifi_Init       |192    |160     |32      |73      |0       |0       |
+|  VGA_xians5_inst     |VGA_xians5      |13793  |12422   |1370    |319     |11      |2       |
+|    u_Rom_VGA         |ROM_VGA         |0      |0       |0       |0       |1       |0       |
+|    u_Rom_Word        |ROM_Word        |0      |0       |0       |0       |10      |0       |
+|  clk_gen_inst1       |clk_gen         |0      |0       |0       |0       |0       |0       |
+|  freq1_inst          |freq1           |3558   |2273    |1278    |247     |0       |2       |
+|  trigger1_inst       |trigger1        |48     |32      |14      |20      |0       |0       |
+|  vga_ctrl_inst       |VGA_ctrl        |143    |82      |61      |20      |0       |0       |
++--------------------------------------------------------------------------------------------+
+
+
+DataNet Average Fanout:
+
+   Index     Fanout     Nets   
+    #1          1       17041  
+    #2          2       8104   
+    #3          3       1562   
+    #4          4        225   
+    #5        5-10       707   
+    #6        11-50      276   
+    #7       51-100      42    
+    #8       101-500     32    
+    #9        >500       14    
+  Average     2.90             

@@ -1,0 +1,5 @@
+C:/Users/25495/Desktop/TCP5/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/QtWaveDemoNew.dir
+C:/Users/25495/Desktop/TCP5/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/25495/Desktop/TCP5/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/25495/Desktop/TCP5/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/QtWaveDemoNew_autogen_timestamp_deps.dir
+C:/Users/25495/Desktop/TCP5/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/CMakeFiles/QtWaveDemoNew_autogen.dir

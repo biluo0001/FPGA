@@ -1,0 +1,50 @@
+<chipwatcher project_name="test" bit_file="test_Runs/phy_1/test.bit" bid_file="test_Runs/phy_1/test_inst.bid" chip_name="EG4S20BG256">
+<!-- HMAC is: 287096cccd20202ff4af6544a002ed82ab13c87f5f35b2c732871e389eee735b -->
+	<instance name="auto_chipwatcher_0" id="0" enabled="yes">
+		<clock clk_name="Adc_Clk_A" polarity="posedge"/>
+		<config bram_name="auto_chipwatcher_0_logicbram" sample_depth="2048"/>
+		<signal_vec>
+			<data_nets>
+				<net name="AD9248_inst/CHA_DATA[0]"/>
+				<net name="AD9248_inst/CHA_DATA[10]"/>
+				<net name="AD9248_inst/CHA_DATA[11]"/>
+				<net name="AD9248_inst/CHA_DATA[12]"/>
+				<net name="AD9248_inst/CHA_DATA[13]"/>
+				<net name="AD9248_inst/CHA_DATA[1]"/>
+				<net name="AD9248_inst/CHA_DATA[2]"/>
+				<net name="AD9248_inst/CHA_DATA[3]"/>
+				<net name="AD9248_inst/CHA_DATA[4]"/>
+				<net name="AD9248_inst/CHA_DATA[5]"/>
+				<net name="AD9248_inst/CHA_DATA[6]"/>
+				<net name="AD9248_inst/CHA_DATA[7]"/>
+				<net name="AD9248_inst/CHA_DATA[8]"/>
+				<net name="AD9248_inst/CHA_DATA[9]"/>
+			</data_nets>
+			<watcher_nodes>
+				<group name="AD9248_inst/CHA_DATA" radix="bin" state="collapse" op="dont_care" type="reg">
+					<net name="AD9248_inst/CHA_DATA[13]" type="reg" trigger="enable"/>
+					<net name="AD9248_inst/CHA_DATA[12]" type="reg" trigger="enable"/>
+					<net name="AD9248_inst/CHA_DATA[11]" type="reg" trigger="enable"/>
+					<net name="AD9248_inst/CHA_DATA[10]" type="reg" trigger="enable"/>
+					<net name="AD9248_inst/CHA_DATA[9]" type="reg" trigger="enable"/>
+					<net name="AD9248_inst/CHA_DATA[8]" type="reg" trigger="enable"/>
+					<net name="AD9248_inst/CHA_DATA[7]" type="reg" trigger="enable"/>
+					<net name="AD9248_inst/CHA_DATA[6]" type="reg" trigger="enable"/>
+					<net name="AD9248_inst/CHA_DATA[5]" type="reg" trigger="enable"/>
+					<net name="AD9248_inst/CHA_DATA[4]" type="reg" trigger="enable"/>
+					<net name="AD9248_inst/CHA_DATA[3]" type="reg" trigger="enable"/>
+					<net name="AD9248_inst/CHA_DATA[2]" type="reg" trigger="enable"/>
+					<net name="AD9248_inst/CHA_DATA[1]" type="reg" trigger="enable"/>
+					<net name="AD9248_inst/CHA_DATA[0]" type="reg" trigger="enable"/>
+				</group>
+			</watcher_nodes>
+		</signal_vec>
+		<trigger name="auto_chipwatcher_0_trigger" position="pre">
+			<condition level="1" enabled="yes" type="basic_and">
+				AD9248_inst/CHA_DATA[0] == low && AD9248_inst/CHA_DATA[10] == low && AD9248_inst/CHA_DATA[11] == low && AD9248_inst/CHA_DATA[12] == low && AD9248_inst/CHA_DATA[13] == low && AD9248_inst/CHA_DATA[1] == low && AD9248_inst/CHA_DATA[2] == low && AD9248_inst/CHA_DATA[3] == low && AD9248_inst/CHA_DATA[4] == low && AD9248_inst/CHA_DATA[5] == low && AD9248_inst/CHA_DATA[6] == low && AD9248_inst/CHA_DATA[7] == low && AD9248_inst/CHA_DATA[8] == low && AD9248_inst/CHA_DATA[9] == low
+			</condition>
+			<log>
+			</log>
+		</trigger>
+	</instance>
+</chipwatcher>

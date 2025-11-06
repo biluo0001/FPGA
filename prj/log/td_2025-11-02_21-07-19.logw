@@ -1,0 +1,33 @@
+============================================================
+   Tang Dynasty, V6.2.168116
+   Copyright (c) 2012-2025 Anlogic Inc.
+   Executable = D:/FPGAgame/TD/bin/td.exe
+   Built at =   16:32:07 Jun 12 2025
+   Run by =     ∑Á“∂√˘¿»
+   Run Date =   Sun Nov  2 21:07:19 2025
+
+   Run on =     LAPTOP-9N835A9K
+============================================================
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-8007 ERROR: syntax error near ')' in VGA_xian5.v(515)
+HDL-8007 ERROR: port 'doa' is not defined in VGA_xian5.v(189)
+HDL-8007 ERROR: port declaration not allowed in 'VGA_xians5' with formal port declaration list in VGA_xian5.v(189)
+HDL-8007 ERROR: port 'addra' is not defined in VGA_xian5.v(191)
+HDL-8007 ERROR: port declaration not allowed in 'VGA_xians5' with formal port declaration list in VGA_xian5.v(191)
+HDL-8007 ERROR: port 'clka' is not defined in VGA_xian5.v(192)
+HDL-8007 ERROR: port declaration not allowed in 'VGA_xians5' with formal port declaration list in VGA_xian5.v(192)
+HDL-8007 ERROR: ignore module module due to previous errors in VGA_xian5.v(1)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-8007 ERROR: port 'doa' is not defined in VGA_xian5.v(189)
+HDL-8007 ERROR: port declaration not allowed in 'VGA_xians5' with formal port declaration list in VGA_xian5.v(189)
+HDL-8007 ERROR: port 'addra' is not defined in VGA_xian5.v(191)
+HDL-8007 ERROR: port declaration not allowed in 'VGA_xians5' with formal port declaration list in VGA_xian5.v(191)
+HDL-8007 ERROR: port 'clka' is not defined in VGA_xian5.v(192)
+HDL-8007 ERROR: port declaration not allowed in 'VGA_xians5' with formal port declaration list in VGA_xian5.v(192)
+HDL-8007 ERROR: ignore module module due to previous errors in VGA_xian5.v(1)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+PRJ-5303 WARNING: Run syn_1 failed.
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)

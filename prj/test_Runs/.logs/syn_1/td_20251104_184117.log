@@ -1,0 +1,752 @@
+============================================================
+   Tang Dynasty, V5.6.71036
+      Copyright (c) 2012-2023 Anlogic Inc.
+   Executable = D:/Anlogic/TD5.6.2/bin/td.exe
+   Built at =   20:34:38 Mar 21 2023
+   Run by =     25495
+   Run Date =   Tue Nov  4 18:41:17 2025
+
+   Run on =     13079006032
+============================================================
+RUN-1002 : start command "open_project test.prj"
+RUN-1001 : Print Global Property
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :        Parameters        |  Settings  |  Default Values  |  Note  
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :          message         |  standard  |     standard     |        
+RUN-1001 :   mixed_pack_place_flow  |     on     |        on        |        
+RUN-1001 :        qor_monitor       |    off     |       off        |        
+RUN-1001 :        syn_ip_flow       |    off     |       off        |        
+RUN-1001 :          thread          |    auto    |       auto       |        
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 : Print Design Property
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :        Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :   default_reg_initial   |    auto    |       auto       |        
+RUN-1001 :        infer_add        |     on     |        on        |        
+RUN-1001 :        infer_fsm        |    off     |       off        |        
+RUN-1001 :        infer_mult       |     on     |        on        |        
+RUN-1001 :        infer_ram        |     on     |        on        |        
+RUN-1001 :        infer_reg        |     on     |        on        |        
+RUN-1001 :   infer_reg_init_value  |     on     |        on        |        
+RUN-1001 :        infer_rom        |     on     |        on        |        
+RUN-1001 :      infer_shifter      |     on     |        on        |        
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 : Print Rtl Property
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :        Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :       compress_add      |   ripple   |      ripple      |        
+RUN-1001 :        elf_sload        |    off     |       off        |        
+RUN-1001 :       fix_undriven      |     0      |        0         |        
+RUN-1001 :         flatten         |    off     |       off        |        
+RUN-1001 :       gate_sharing      |     on     |        on        |        
+RUN-1001 :    hdl_warning_level    |   normal   |      normal      |        
+RUN-1001 :   impl_internal_tribuf  |     on     |        on        |        
+RUN-1001 :      impl_set_reset     |     on     |        on        |        
+RUN-1001 :        infer_gsr        |    off     |       off        |        
+RUN-1001 :      keep_hierarchy     |    auto    |       auto       |        
+RUN-1001 :        max_fanout       |    9999    |       9999       |        
+RUN-1001 :      max_oh2bin_len     |     10     |        10        |        
+RUN-1001 :       merge_equal       |     on     |        on        |        
+RUN-1001 :       merge_equiv       |     on     |        on        |        
+RUN-1001 :        merge_mux        |    off     |       off        |        
+RUN-1001 :     min_control_set     |     8      |        8         |        
+RUN-1001 :      min_ripple_len     |    auto    |       auto       |        
+RUN-1001 :       oh2bin_ratio      |    0.08    |       0.08       |        
+RUN-1001 :     opt_adder_fanout    |     on     |        on        |        
+RUN-1001 :        opt_arith        |     on     |        on        |        
+RUN-1001 :       opt_big_gate      |    off     |       off        |        
+RUN-1001 :        opt_const        |     on     |        on        |        
+RUN-1001 :      opt_const_mult     |     on     |        on        |        
+RUN-1001 :       opt_lessthan      |     on     |        on        |        
+RUN-1001 :         opt_mux         |    off     |       off        |        
+RUN-1001 :         opt_ram         |    high    |       high       |        
+RUN-1001 :      rtl_sim_model      |    off     |       off        |        
+RUN-1001 :         seq_syn         |     on     |        on        |        
+RUN-1001 : --------------------------------------------------------------
+HDL-1007 : analyze verilog file ../../al_ip/clk_gen.v
+HDL-1007 : undeclared symbol 'open', assumed default net type 'wire' in ../../al_ip/clk_gen.v(71)
+HDL-1007 : analyze verilog file ../../al_ip/PLL0.v
+HDL-1007 : undeclared symbol 'PLL0_open36', assumed default net type 'wire' in ../../al_ip/PLL0.v(78)
+HDL-1007 : undeclared symbol 'PLL0_open44', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open43', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open42', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open41', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open40', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open39', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open38', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open37', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open47', assumed default net type 'wire' in ../../al_ip/PLL0.v(86)
+HDL-1007 : undeclared symbol 'PLL0_open46', assumed default net type 'wire' in ../../al_ip/PLL0.v(86)
+HDL-1007 : undeclared symbol 'PLL0_open45', assumed default net type 'wire' in ../../al_ip/PLL0.v(86)
+HDL-1007 : analyze verilog file ../../al_ip/Rom_SineData.v
+HDL-1007 : analyze verilog file ../../al_ip/ROM_VGA.v
+HDL-1007 : analyze verilog file ../../al_ip/ROM_Word.v
+HDL-1007 : analyze verilog file ../../TOP.v
+HDL-1007 : undeclared symbol 'rgb_valid', assumed default net type 'wire' in ../../TOP.v(101)
+HDL-1007 : undeclared symbol 'sample_count', assumed default net type 'wire' in ../../TOP.v(129)
+HDL-1007 : undeclared symbol 'trigger_condition', assumed default net type 'wire' in ../../TOP.v(130)
+HDL-1007 : undeclared symbol 'valid', assumed default net type 'wire' in ../../TOP.v(160)
+HDL-5007 WARNING: redeclaration of ANSI port 'key1' is not allowed in ../../TOP.v(163)
+HDL-1007 : analyze verilog file ../../AD9248.v
+HDL-1007 : analyze verilog file ../../VGA_ctrl.v
+HDL-5007 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in ../../VGA_ctrl.v(36)
+HDL-1007 : analyze verilog file ../../trigger1.v
+HDL-1007 : analyze verilog file ../../MIN_MAX.v
+HDL-1007 : analyze verilog file ../../VGA_xian5.v
+HDL-1007 : analyze verilog file ../../DAC/Fre_ControlWord.v
+HDL-1007 : analyze verilog file ../../DAC/Key_Delay.v
+HDL-1007 : analyze verilog file ../../DAC/ROM_Addr_Add.v
+HDL-1007 : analyze verilog file ../../DAC/Sel_WaveType.v
+HDL-1007 : analyze verilog file ../../DAC/Translation.v
+HDL-1007 : analyze verilog file ../../DAC/uart_rx.v
+HDL-1007 : analyze verilog file ../../DAC/DAC904.v
+HDL-1007 : analyze verilog file ../../freq1.v
+RUN-1001 : Project manager successfully analyzed 19 source files.
+RUN-1002 : start command "import_device eagle_s20.db -package EG4S20BG256"
+ARC-1001 : Device Initialization.
+ARC-1001 : ------------------------------------------------------------------
+ARC-1001 :            OPTION            |          IO          |   SETTING   
+ARC-1001 : ------------------------------------------------------------------
+ARC-1001 :   cso_b/cclk/mosi/miso/dout  |  T3/R11/T10/P10/S11  |    gpio    
+ARC-1001 :             done             |         P13          |    gpio    
+ARC-1001 :           program_b          |          T2          |  dedicate  
+ARC-1001 :        tdi/tms/tck/tdo       |   C12/A15/C14/E14    |  dedicate  
+ARC-1001 : ------------------------------------------------------------------
+ARC-1004 : Device setting, marked 5 dedicate IOs in total.
+RUN-1002 : start command "elaborate -top TOP"
+RUN-1001 : Print Design Property
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :        Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :   default_reg_initial   |    auto    |       auto       |        
+RUN-1001 :        infer_add        |     on     |        on        |        
+RUN-1001 :        infer_fsm        |    off     |       off        |        
+RUN-1001 :        infer_mult       |     on     |        on        |        
+RUN-1001 :        infer_ram        |     on     |        on        |        
+RUN-1001 :        infer_reg        |     on     |        on        |        
+RUN-1001 :   infer_reg_init_value  |     on     |        on        |        
+RUN-1001 :        infer_rom        |     on     |        on        |        
+RUN-1001 :      infer_shifter      |     on     |        on        |        
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 : Print Rtl Property
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :        Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :       compress_add      |   ripple   |      ripple      |        
+RUN-1001 :        elf_sload        |    off     |       off        |        
+RUN-1001 :       fix_undriven      |     0      |        0         |        
+RUN-1001 :         flatten         |    off     |       off        |        
+RUN-1001 :       gate_sharing      |     on     |        on        |        
+RUN-1001 :    hdl_warning_level    |   normal   |      normal      |        
+RUN-1001 :   impl_internal_tribuf  |     on     |        on        |        
+RUN-1001 :      impl_set_reset     |     on     |        on        |        
+RUN-1001 :        infer_gsr        |    off     |       off        |        
+RUN-1001 :      keep_hierarchy     |    auto    |       auto       |        
+RUN-1001 :        max_fanout       |    9999    |       9999       |        
+RUN-1001 :      max_oh2bin_len     |     10     |        10        |        
+RUN-1001 :       merge_equal       |     on     |        on        |        
+RUN-1001 :       merge_equiv       |     on     |        on        |        
+RUN-1001 :        merge_mux        |    off     |       off        |        
+RUN-1001 :     min_control_set     |     8      |        8         |        
+RUN-1001 :      min_ripple_len     |    auto    |       auto       |        
+RUN-1001 :       oh2bin_ratio      |    0.08    |       0.08       |        
+RUN-1001 :     opt_adder_fanout    |     on     |        on        |        
+RUN-1001 :        opt_arith        |     on     |        on        |        
+RUN-1001 :       opt_big_gate      |    off     |       off        |        
+RUN-1001 :        opt_const        |     on     |        on        |        
+RUN-1001 :      opt_const_mult     |     on     |        on        |        
+RUN-1001 :       opt_lessthan      |     on     |        on        |        
+RUN-1001 :         opt_mux         |    off     |       off        |        
+RUN-1001 :         opt_ram         |    high    |       high       |        
+RUN-1001 :      rtl_sim_model      |    off     |       off        |        
+RUN-1001 :         seq_syn         |     on     |        on        |        
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 : Print Global Property
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :        Parameters        |  Settings  |  Default Values  |  Note  
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :          message         |  standard  |     standard     |        
+RUN-1001 :   mixed_pack_place_flow  |     on     |        on        |        
+RUN-1001 :        qor_monitor       |    off     |       off        |        
+RUN-1001 :        syn_ip_flow       |    off     |       off        |        
+RUN-1001 :          thread          |    auto    |       auto       |        
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 : Print Design Property
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :        Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :   default_reg_initial   |    auto    |       auto       |        
+RUN-1001 :        infer_add        |     on     |        on        |        
+RUN-1001 :        infer_fsm        |    off     |       off        |        
+RUN-1001 :        infer_mult       |     on     |        on        |        
+RUN-1001 :        infer_ram        |     on     |        on        |        
+RUN-1001 :        infer_reg        |     on     |        on        |        
+RUN-1001 :   infer_reg_init_value  |     on     |        on        |        
+RUN-1001 :        infer_rom        |     on     |        on        |        
+RUN-1001 :      infer_shifter      |     on     |        on        |        
+RUN-1001 : --------------------------------------------------------------
+HDL-1007 : elaborate module TOP in ../../TOP.v(2)
+HDL-1007 : elaborate module AD9248 in ../../AD9248.v(1)
+HDL-1007 : elaborate module clk_gen in ../../al_ip/clk_gen.v(22)
+HDL-1007 : elaborate module EG_LOGIC_BUFG in D:/Anlogic/TD5.6.2/arch/eagle_macro.v(8)
+HDL-1007 : elaborate module EG_PHY_PLL(FIN="50.000",REFCLK_DIV=2,CLKC0_DIV=40,CLKC0_ENABLE="ENABLE",FEEDBK_PATH="CLKC0_EXT",STDBY_ENABLE="DISABLE",CLKC0_CPHASE=39,GMC_GAIN=2,ICP_CURRENT=9,KVCO=2,LPF_CAPACITOR=1,LPF_RESISTOR=8,SYNC_ENABLE="DISABLE") in D:/Anlogic/TD5.6.2/arch/eagle_macro.v(930)
+HDL-1007 : elaborate module VGA_ctrl in ../../VGA_ctrl.v(2)
+HDL-1007 : elaborate module MIN_MAX in ../../MIN_MAX.v(1)
+HDL-5007 WARNING: actual bit length 28 differs from formal bit length 29 for port 'window_size' in ../../TOP.v(114)
+HDL-1007 : elaborate module trigger1 in ../../trigger1.v(1)
+HDL-5007 WARNING: actual bit length 1 differs from formal bit length 10 for port 'sample_count' in ../../TOP.v(129)
+HDL-1007 : elaborate module freq1 in ../../freq1.v(1)
+HDL-5007 WARNING: port 'dia' is not connected on this instance in ../../VGA_xian5.v(195)
+HDL-1007 : elaborate module VGA_xians5 in ../../VGA_xian5.v(1)
+HDL-1007 : extracting RAM for identifier 'waveform_ram0' in ../../VGA_xian5.v(72)
+HDL-1007 : extracting RAM for identifier 'waveform_ram1' in ../../VGA_xian5.v(73)
+HDL-1007 : elaborate module ROM_VGA in ../../al_ip/ROM_VGA.v(14)
+HDL-1007 : elaborate module EG_LOGIC_BRAM(DATA_WIDTH_A=16,DATA_WIDTH_B=16,ADDR_WIDTH_A=9,ADDR_WIDTH_B=9,DATA_DEPTH_A=448,DATA_DEPTH_B=448,MODE="SP",INIT_FILE="../mif/figure.mif") in D:/Anlogic/TD5.6.2/arch/eagle_macro.v(1032)
+HDL-1007 : elaborate module ROM_Word in ../../al_ip/ROM_Word.v(14)
+HDL-1007 : elaborate module EG_LOGIC_BRAM(DATA_WIDTH_A=168,DATA_WIDTH_B=168,ADDR_WIDTH_A=9,ADDR_WIDTH_B=9,DATA_DEPTH_A=336,DATA_DEPTH_B=336,MODE="SP",INIT_FILE="../mif/word.mif") in D:/Anlogic/TD5.6.2/arch/eagle_macro.v(1032)
+HDL-7007 CRITICAL-WARNING: use of 'zhouqi_voltage_int' without initialization in static subprogram 'zhouqi_voltage_int' may create unintended latch behavior in ../../VGA_xian5.v(818)
+HDL-5007 WARNING: input port 'dia[15]' remains unconnected for this instance in ../../VGA_xian5.v(195)
+HDL-5007 WARNING: actual bit length 1 differs from formal bit length 2 for port 'display_mode' in ../../TOP.v(174)
+HDL-1007 : port 'extlock' remains unconnected for this instance in ../../DAC/DAC904.v(35)
+HDL-1007 : elaborate module DAC904 in ../../DAC/DAC904.v(1)
+HDL-1007 : elaborate module PLL0 in ../../al_ip/PLL0.v(23)
+HDL-1007 : elaborate module EG_PHY_PLL(FIN="50.000000",REFCLK_DIV=5,FBCLK_DIV=18,CLKC0_DIV=6,CLKC1_DIV=6,CLKC0_ENABLE="ENABLE",CLKC1_ENABLE="ENABLE",FEEDBK_PATH="CLKC0_EXT",STDBY_ENABLE="DISABLE",CLKC0_CPHASE=5,CLKC1_CPHASE=5,GMC_GAIN=0,ICP_CURRENT=9,KVCO=2,LPF_CAPACITOR=2,LPF_RESISTOR=8,SYNC_ENABLE="DISABLE") in D:/Anlogic/TD5.6.2/arch/eagle_macro.v(930)
+HDL-1007 : elaborate module uart_rx in ../../DAC/uart_rx.v(1)
+HDL-1007 : elaborate module Fre_ControlWord in ../../DAC/Fre_ControlWord.v(2)
+HDL-1007 : elaborate module Key_Delay in ../../DAC/Key_Delay.v(2)
+HDL-1007 : elaborate module ROM_Addr_Add in ../../DAC/ROM_Addr_Add.v(2)
+HDL-1007 : elaborate module Rom_SineData in ../../al_ip/Rom_SineData.v(14)
+HDL-1007 : elaborate module EG_LOGIC_BRAM(DATA_WIDTH_A=14,DATA_WIDTH_B=14,ADDR_WIDTH_A=12,ADDR_WIDTH_B=12,DATA_DEPTH_A=4096,DATA_DEPTH_B=4096,MODE="SP",INIT_FILE="../mif/SineWaveData.mif") in D:/Anlogic/TD5.6.2/arch/eagle_macro.v(1032)
+HDL-1007 : elaborate module Sel_WaveType in ../../DAC/Sel_WaveType.v(2)
+HDL-1007 : elaborate module Translation in ../../DAC/Translation.v(2)
+HDL-5007 WARNING: net 'Rom_Addr[11]' does not have a driver in ../../TOP.v(54)
+HDL-5001 WARNING: Contains anonymous inst(s) and/or net(s) that have not been renamed
+HDL-5001 WARNING: Contains anonymous inst(s) and/or net(s) that have not been renamed
+HDL-5001 WARNING: Contains anonymous inst(s) and/or net(s) that have not been renamed
+HDL-5001 WARNING: Contains anonymous inst(s) and/or net(s) that have not been renamed
+HDL-1200 : Current top model is TOP
+HDL-1100 : Inferred 2 RAMs.
+RUN-1003 : finish command "elaborate -top TOP" in  1.062022s wall, 0.968750s user + 0.062500s system = 1.031250s CPU (97.1%)
+
+RUN-1004 : used memory is 192 MB, reserved memory is 166 MB, peak memory is 265 MB
+RUN-1002 : start command "export_db test_elaborate.db"
+RUN-1001 : Exported /
+RUN-1001 : Exported flow parameters
+RUN-1001 : Exported libs
+RUN-1001 : Exported entities
+RUN-1001 : Exported ports
+RUN-1001 : Exported pins
+RUN-1001 : Exported instances
+RUN-1001 : Exported nets
+RUN-1001 : Exported buses
+RUN-1001 : Exported models
+RUN-1001 : Exported congestions
+RUN-1001 : Exported violations
+RUN-1001 : Exported IO constraints
+RUN-1001 : Exported Inst constraints
+RUN-1002 : start command "read_adc ../../anjian.adc"
+RUN-1002 : start command "set_pin_assignment  Adc_Clk_A   LOCATION = T15; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Adc_Clk_B   LOCATION = G14; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Adc_In[0]   LOCATION = J16; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Adc_In[10]   LOCATION = P15; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Adc_In[11]   LOCATION = P16; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Adc_In[12]   LOCATION = R15; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Adc_In[13]   LOCATION = R16; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Adc_In[1]   LOCATION = K15; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Adc_In[2]   LOCATION = H16; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Adc_In[3]   LOCATION = H15; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Adc_In[4]   LOCATION = M16; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Adc_In[5]   LOCATION = K16; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Adc_In[6]   LOCATION = L16; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Adc_In[7]   LOCATION = M15; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Adc_In[8]   LOCATION = N14; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Adc_In[9]   LOCATION = N16; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Dac_Clk   LOCATION = G11; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Dac_Data[0]   LOCATION = E15; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Dac_Data[10]   LOCATION = H14; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Dac_Data[11]   LOCATION = H13; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Dac_Data[12]   LOCATION = F13; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Dac_Data[13]   LOCATION = G12; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Dac_Data[1]   LOCATION = D16; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Dac_Data[2]   LOCATION = M10; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Dac_Data[3]   LOCATION = L10; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Dac_Data[4]   LOCATION = P11; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Dac_Data[5]   LOCATION = M14; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Dac_Data[6]   LOCATION = L14; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Dac_Data[7]   LOCATION = K12; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Dac_Data[8]   LOCATION = J13; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Dac_Data[9]   LOCATION = J14; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  Key_Amp   LOCATION = B1; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Key_Fre   LOCATION = A2; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Key_Trans   LOCATION = C1; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Key_Wave   LOCATION = B2; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Otr_A   LOCATION = R14; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Otr_B   LOCATION = G16; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Switch1   LOCATION = C7; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Switch2   LOCATION = C6; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  Uart_Key   LOCATION = P4; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  hsync   LOCATION = E7; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  key1   LOCATION = C5; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  sys_clk   LOCATION = R7; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  sys_rst_n   LOCATION = C8; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; "
+RUN-1002 : start command "set_pin_assignment  vga_rgb[0]   LOCATION = F6; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  vga_rgb[10]   LOCATION = L8; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  vga_rgb[11]   LOCATION = E13; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  vga_rgb[1]   LOCATION = E6; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  vga_rgb[2]   LOCATION = D6; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  vga_rgb[3]   LOCATION = D5; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  vga_rgb[4]   LOCATION = T5; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  vga_rgb[5]   LOCATION = P5; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  vga_rgb[6]   LOCATION = N5; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  vga_rgb[7]   LOCATION = N6; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  vga_rgb[8]   LOCATION = R5; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  vga_rgb[9]   LOCATION = L7; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1002 : start command "set_pin_assignment  vsync   LOCATION = F7; IOSTANDARD = LVCMOS25; DRIVESTRENGTH = 8; PULLTYPE = NONE; "
+RUN-1001 : Starting of IO setups legality check.
+RUN-1001 : Starting of IO setups legality check.
+RUN-1001 : Starting of IO vref setups legality check.
+RUN-1002 : start command "optimize_rtl"
+RUN-1001 : Open license file D:/Anlogic/TD5.6.2/license/Anlogic.lic
+RUN-1001 : Print Global Property
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :        Parameters        |  Settings  |  Default Values  |  Note  
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :          message         |  standard  |     standard     |        
+RUN-1001 :   mixed_pack_place_flow  |     on     |        on        |        
+RUN-1001 :        qor_monitor       |    off     |       off        |        
+RUN-1001 :        syn_ip_flow       |    off     |       off        |        
+RUN-1001 :          thread          |    auto    |       auto       |        
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 : Print Rtl Property
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :        Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :       compress_add      |   ripple   |      ripple      |        
+RUN-1001 :        elf_sload        |    off     |       off        |        
+RUN-1001 :       fix_undriven      |     0      |        0         |        
+RUN-1001 :         flatten         |    off     |       off        |        
+RUN-1001 :       gate_sharing      |     on     |        on        |        
+RUN-1001 :    hdl_warning_level    |   normal   |      normal      |        
+RUN-1001 :   impl_internal_tribuf  |     on     |        on        |        
+RUN-1001 :      impl_set_reset     |     on     |        on        |        
+RUN-1001 :        infer_gsr        |    off     |       off        |        
+RUN-1001 :      keep_hierarchy     |    auto    |       auto       |        
+RUN-1001 :        max_fanout       |    9999    |       9999       |        
+RUN-1001 :      max_oh2bin_len     |     10     |        10        |        
+RUN-1001 :       merge_equal       |     on     |        on        |        
+RUN-1001 :       merge_equiv       |     on     |        on        |        
+RUN-1001 :        merge_mux        |    off     |       off        |        
+RUN-1001 :     min_control_set     |     8      |        8         |        
+RUN-1001 :      min_ripple_len     |    auto    |       auto       |        
+RUN-1001 :       oh2bin_ratio      |    0.08    |       0.08       |        
+RUN-1001 :     opt_adder_fanout    |     on     |        on        |        
+RUN-1001 :        opt_arith        |     on     |        on        |        
+RUN-1001 :       opt_big_gate      |    off     |       off        |        
+RUN-1001 :        opt_const        |     on     |        on        |        
+RUN-1001 :      opt_const_mult     |     on     |        on        |        
+RUN-1001 :       opt_lessthan      |     on     |        on        |        
+RUN-1001 :         opt_mux         |    off     |       off        |        
+RUN-1001 :         opt_ram         |    high    |       high       |        
+RUN-1001 :      rtl_sim_model      |    off     |       off        |        
+RUN-1001 :         seq_syn         |     on     |        on        |        
+RUN-1001 : --------------------------------------------------------------
+SYN-1012 : SanityCheck: Model "TOP"
+SYN-1012 : SanityCheck: Model "AD9248"
+SYN-1012 : SanityCheck: Model "MIN_MAX"
+SYN-1012 : SanityCheck: Model "DAC904"
+SYN-1012 : SanityCheck: Model "PLL0"
+SYN-1012 : SanityCheck: Model "uart_rx"
+SYN-1012 : SanityCheck: Model "Fre_ControlWord"
+SYN-1012 : SanityCheck: Model "Key_Delay"
+SYN-1012 : SanityCheck: Model "ROM_Addr_Add"
+SYN-1012 : SanityCheck: Model "Rom_SineData"
+SYN-1012 : SanityCheck: Model "Sel_WaveType"
+SYN-1012 : SanityCheck: Model "Translation"
+SYN-1012 : SanityCheck: Model "VGA_xians5"
+SYN-1012 : SanityCheck: Model "ROM_VGA"
+SYN-1012 : SanityCheck: Model "ROM_Word"
+SYN-1012 : SanityCheck: Model "clk_gen"
+SYN-1012 : SanityCheck: Model "freq1"
+SYN-1012 : SanityCheck: Model "trigger1"
+SYN-1012 : SanityCheck: Model "VGA_ctrl"
+SYN-1043 : Mark clk_gen as IO macro for instance bufg_feedback
+SYN-1043 : Mark PLL0 as IO macro for instance bufg_feedback
+SYN-1043 : Mark DAC904 as IO macro for instance My_PLL0
+SYN-1011 : Flatten model TOP
+SYN-1032 : 37568/3306 useful/useless nets, 17540/56 useful/useless insts
+SYN-1001 : Bypass 1 mux instances
+SYN-1001 : Optimize 489 less-than instances
+SYN-1016 : Merged 2724 instances.
+SYN-1027 : Infer Logic DRAM(VGA_xians5_inst/ramread0_syn_6) read 1024x14, write 1024x14
+SYN-1027 : Infer Logic DRAM(VGA_xians5_inst/ramread0_syn_7) read 1024x14, write 1024x14
+SYN-1027 : Infer Logic DRAM(VGA_xians5_inst/ramread2_syn_6) read 1024x14, write 1024x14
+SYN-1027 : Infer Logic DRAM(VGA_xians5_inst/ramread2_syn_7) read 1024x14, write 1024x14
+SYN-1023 : Infer 4 Logic DRAMs, 0 Logic BRAMs.
+SYN-1032 : 16669/17599 useful/useless nets, 6253/9005 useful/useless insts
+SYN-1016 : Merged 705 instances.
+SYN-5011 WARNING: Undriven pin: model "TOP" / inst "VGA_xians5_inst/sel0_syn_167" in ../../VGA_xian5.v(800) / pin "i0"
+SYN-5011 WARNING: Undriven pin: model "TOP" / inst "VGA_xians5_inst/sel0_syn_167" in ../../VGA_xian5.v(800) / pin "i1"
+SYN-5011 WARNING: Undriven pin: model "TOP" / inst "VGA_xians5_inst/sel0_syn_168" in ../../VGA_xian5.v(800) / pin "i0"
+SYN-5011 WARNING: Undriven pin: model "TOP" / inst "VGA_xians5_inst/sel0_syn_184" in ../../VGA_xian5.v(800) / pin "i0"
+SYN-5011 WARNING: Undriven pin: model "TOP" / inst "VGA_xians5_inst/sel0_syn_184" in ../../VGA_xian5.v(800) / pin "i1"
+SYN-5011 WARNING: Undriven pin: model "TOP" / inst "VGA_xians5_inst/sel1_syn_167" in ../../VGA_xian5.v(800) / pin "i0"
+SYN-5011 WARNING: Undriven pin: model "TOP" / inst "VGA_xians5_inst/sel1_syn_167" in ../../VGA_xian5.v(800) / pin "i1"
+SYN-5011 WARNING: Undriven pin: model "TOP" / inst "VGA_xians5_inst/sel1_syn_168" in ../../VGA_xian5.v(800) / pin "i0"
+SYN-5011 WARNING: Undriven pin: model "TOP" / inst "VGA_xians5_inst/sel1_syn_184" in ../../VGA_xian5.v(800) / pin "i0"
+SYN-5011 WARNING: Undriven pin: model "TOP" / inst "VGA_xians5_inst/sel1_syn_184" in ../../VGA_xian5.v(800) / pin "i1"
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[15]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[15]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[14]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[14]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[13]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[13]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[12]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[12]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[11]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[11]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[10]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[10]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[9]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[9]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[8]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[8]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[7]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[7]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[6]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[6]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[5]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[5]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[4]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[4]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[3]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[3]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[2]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[2]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[1]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[1]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/dia[0]" in ../../al_ip/ROM_VGA.v(28)
+SYN-5014 WARNING: the net's pin: pin "dia[0]" in ../../al_ip/ROM_VGA.v(50)
+SYN-5013 WARNING: Undriven net: model "TOP" / net "VGA_xians5_inst/u_Rom_VGA/wea" in ../../al_ip/ROM_VGA.v(30)
+SYN-5014 WARNING: the net's pin: pin "wea" in ../../al_ip/ROM_VGA.v(50)
+SYN-5025 WARNING: Using 0 for all undriven pins and nets
+SYN-1032 : 15752/374 useful/useless nets, 10483/1127 useful/useless insts
+SYN-1014 : Optimize round 1
+SYN-1032 : 15489/263 useful/useless nets, 10286/197 useful/useless insts
+SYN-1017 : Remove 9 const input seq instances
+SYN-1002 :     U_DAC/Voice_Uart_key/reg1_syn_5
+SYN-1002 :     U_DAC/u_Fre_ControlWord/reg0_syn_65
+SYN-1002 :     U_DAC/u_Sel_WaveType/reg0_syn_16
+SYN-1002 :     VGA_xians5_inst/reg25_syn_2
+SYN-1002 :     VGA_xians5_inst/reg27_syn_2
+SYN-1002 :     VGA_xians5_inst/reg4_syn_2
+SYN-1002 :     VGA_xians5_inst/reg4_syn_5
+SYN-1002 :     VGA_xians5_inst/reg40_syn_11
+SYN-1002 :     VGA_xians5_inst/reg41_syn_11
+SYN-1019 : Optimized 1315 mux instances.
+SYN-1021 : Optimized 6 onehot mux instances.
+SYN-1020 : Optimized 483 distributor mux.
+SYN-1001 : Optimize 93 less-than instances
+SYN-1019 : Optimized 177 mux instances.
+SYN-1016 : Merged 1228 instances.
+SYN-1015 : Optimize round 1, 6632 better
+SYN-1014 : Optimize round 2
+SYN-1044 : Optimized 3 inv instances.
+SYN-1032 : 11551/580 useful/useless nets, 7571/707 useful/useless insts
+SYN-1017 : Remove 4 const input seq instances
+SYN-1002 :     U_DAC/u_Fre_ControlWord/reg0_syn_2
+SYN-1002 :     VGA_xians5_inst/reg13_syn_10
+SYN-1002 :     freq1_inst/reg6_syn_28
+SYN-1002 :     VGA_xians5_inst/reg12_syn_10
+SYN-1019 : Optimized 38 mux instances.
+SYN-1020 : Optimized 69 distributor mux.
+SYN-1019 : Optimized 1 mux instances.
+SYN-1016 : Merged 490 instances.
+SYN-1015 : Optimize round 2, 2092 better
+SYN-1032 : 11325/28 useful/useless nets, 7352/300 useful/useless insts
+SYN-3004 : Optimized 20 const0 DFF(s)
+SYN-3004 : Optimized 5 const0 DFF(s)
+SYN-3004 : Optimized 1 const0 DFF(s)
+SYN-3004 : Optimized 1 const0 DFF(s)
+SYN-1032 : 11268/57 useful/useless nets, 7319/6 useful/useless insts
+SYN-1014 : Optimize round 1
+SYN-1019 : Optimized 28 mux instances.
+SYN-1020 : Optimized 6 distributor mux.
+SYN-1016 : Merged 14 instances.
+SYN-1015 : Optimize round 1, 130 better
+SYN-1014 : Optimize round 2
+SYN-1032 : 11198/66 useful/useless nets, 7273/9 useful/useless insts
+SYN-1019 : Optimized 68 mux instances.
+SYN-1016 : Merged 5 instances.
+SYN-1015 : Optimize round 2, 201 better
+SYN-1014 : Optimize round 3
+SYN-1032 : 11056/11 useful/useless nets, 7194/5 useful/useless insts
+SYN-1019 : Optimized 43 mux instances.
+SYN-1015 : Optimize round 3, 58 better
+SYN-1014 : Optimize round 4
+SYN-1032 : 10970/3 useful/useless nets, 7148/3 useful/useless insts
+SYN-1015 : Optimize round 4, 9 better
+SYN-1014 : Optimize round 5
+SYN-1015 : Optimize round 5, 0 better
+RUN-1003 : finish command "optimize_rtl" in  6.527414s wall, 6.046875s user + 0.359375s system = 6.406250s CPU (98.1%)
+
+RUN-1004 : used memory is 228 MB, reserved memory is 204 MB, peak memory is 265 MB
+RUN-1002 : start command "report_area -file test_rtl.area"
+RUN-1001 : standard
+***Report Model: TOP Device: EG4S20BG256***
+
+IO Statistics
+#IO                        57
+  #input                   26
+  #output                  31
+  #inout                    0
+
+Gate Statistics
+#Basic gates             4709
+  #and                    378
+  #nand                     0
+  #or                      24
+  #nor                      0
+  #xor                      4
+  #xnor                     0
+  #buf                      0
+  #not                    448
+  #bufif1                   0
+  #MX21                  2711
+  #FADD                     0
+  #DFF                   1144
+  #LATCH                    0
+#MACRO_ADD                858
+#MACRO_EQ                  43
+#MACRO_MULT                 5
+#MACRO_MUX               1491
+#MACRO_OTHERS               9
+
+Report Hierarchy Area:
++---------------------------------------------------------------+
+|Instance              |Module          |gates  |seq    |macros |
++---------------------------------------------------------------+
+|top                   |TOP             |3565   |1144   |915    |
+|  AD9248_inst         |AD9248          |1      |0      |0      |
+|  MIN_MAX_inst        |MIN_MAX         |6      |80     |6      |
+|  U_DAC               |DAC904          |411    |480    |208    |
+|    My_PLL0           |PLL0            |0      |0      |1      |
+|    Voice_Uart_key    |uart_rx         |35     |43     |15     |
+|    u_Fre_ControlWord |Fre_ControlWord |1      |124    |13     |
+|      u_Key_Delay     |Key_Delay       |0      |65     |4      |
+|    u_ROM_Addr_Add    |ROM_Addr_Add    |0      |59     |1      |
+|    u_Rom_SineData    |Rom_SineData    |0      |0      |1      |
+|    u_Sel_WaveType    |Sel_WaveType    |286    |166    |139    |
+|      u_Key_Delay     |Key_Delay       |0      |65     |4      |
+|      u_Key_Delay_Amp |Key_Delay       |0      |65     |4      |
+|    u_Translation     |Translation     |88     |88     |37     |
+|      u_Key_Delay     |Key_Delay       |0      |65     |4      |
+|  VGA_xians5_inst     |VGA_xians5      |2134   |294    |554    |
+|    u_Rom_VGA         |ROM_VGA         |0      |0      |1      |
+|    u_Rom_Word        |ROM_Word        |0      |0      |1      |
+|  clk_gen_inst1       |clk_gen         |0      |0      |1      |
+|  freq1_inst          |freq1           |1001   |244    |128    |
+|  trigger1_inst       |trigger1        |4      |26     |3      |
+|  vga_ctrl_inst       |VGA_ctrl        |7      |20     |15     |
++---------------------------------------------------------------+
+
+RUN-1002 : start command "export_db test_rtl.db"
+RUN-1001 : Exported /
+RUN-1001 : Exported flow parameters
+RUN-1001 : Exported libs
+RUN-1001 : Exported entities
+RUN-1001 : Exported ports
+RUN-1001 : Exported pins
+RUN-1001 : Exported instances
+RUN-1001 : Exported nets
+RUN-1001 : Exported buses
+RUN-1001 : Exported models
+RUN-1001 : Exported congestions
+RUN-1001 : Exported violations
+RUN-1001 : Exported IO constraints
+RUN-1001 : Exported Inst constraints
+RUN-1002 : start command "optimize_gate -maparea test_gate.area"
+RUN-1001 : Open license file D:/Anlogic/TD5.6.2/license/Anlogic.lic
+RUN-1001 : Print Global Property
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :        Parameters        |  Settings  |  Default Values  |  Note  
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :          message         |  standard  |     standard     |        
+RUN-1001 :   mixed_pack_place_flow  |     on     |        on        |        
+RUN-1001 :        qor_monitor       |    off     |       off        |        
+RUN-1001 :        syn_ip_flow       |    off     |       off        |        
+RUN-1001 :          thread          |    auto    |       auto       |        
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 : Print Gate Property
+RUN-1001 : ------------------------------------------------------------------
+RUN-1001 :          Parameters         |  Settings  |  Default Values  |  Note  
+RUN-1001 : ------------------------------------------------------------------
+RUN-1001 :         cascade_dsp         |    off     |       off        |        
+RUN-1001 :         cascade_eram        |    off     |       off        |        
+RUN-1001 :        gate_sim_model       |    off     |       off        |        
+RUN-1001 :        map_sim_model        |    off     |       off        |        
+RUN-1001 :         map_strategy        |     1      |        1         |        
+RUN-1001 :           opt_area          |   medium   |      medium      |        
+RUN-1001 :          opt_timing         |    auto    |       auto       |        
+RUN-1001 :         pack_effort         |   medium   |      medium      |        
+RUN-1001 :      pack_lslice_ripple     |     on     |        on        |        
+RUN-1001 :   pack_lslice_ripple_ratio  |    0.5     |       0.5        |        
+RUN-1001 :        pack_seq_in_io       |    auto    |       auto       |        
+RUN-1001 :        ph1_mux_ratio        |    1.0     |       1.0        |        
+RUN-1001 :            report           |  standard  |     standard     |        
+RUN-1001 :           retiming          |    off     |       off        |        
+RUN-1001 : ------------------------------------------------------------------
+SYN-2001 : Map 57 IOs to PADs
+SYN-1032 : 11013/14 useful/useless nets, 7176/29 useful/useless insts
+RUN-1002 : start command "update_pll_param -module TOP"
+SYN-2501 : Processed 0 LOGIC_BUF instances.
+SYN-2501 : 2 BUFG to GCLK
+SYN-2512 : LOGIC BRAM "U_DAC/u_Rom_SineData/inst"
+SYN-2541 : Reading BRAM "U_DAC/u_Rom_SineData/inst" init file "C:\Users\25495\Desktop\s\Sum3\Test-3\prj\mif\SineWaveData.mif"
+SYN-2542 : Parsing MIF init file
+SYN-2512 : LOGIC BRAM "VGA_xians5_inst/u_Rom_VGA/inst"
+SYN-2541 : Reading BRAM "VGA_xians5_inst/u_Rom_VGA/inst" init file "C:\Users\25495\Desktop\s\Sum3\Test-3\prj\mif\figure.mif"
+SYN-2542 : Parsing MIF init file
+SYN-2512 : LOGIC BRAM "VGA_xians5_inst/u_Rom_Word/inst"
+SYN-2541 : Reading BRAM "VGA_xians5_inst/u_Rom_Word/inst" init file "C:\Users\25495\Desktop\s\Sum3\Test-3\prj\mif\word.mif"
+SYN-2542 : Parsing MIF init file
+SYN-2531 : Dram(VGA_xians5_inst/ramread0_syn_6) write 1024x14, read 1024x14
+SYN-2531 : Dram(VGA_xians5_inst/ramread0_syn_7) write 1024x14, read 1024x14
+SYN-2531 : Dram(VGA_xians5_inst/ramread2_syn_6) write 1024x14, read 1024x14
+SYN-2531 : Dram(VGA_xians5_inst/ramread2_syn_7) write 1024x14, read 1024x14
+SYN-2571 : Map 5 macro multiplier
+SYN-2571 : Optimize after map_dsp, round 1
+SYN-1032 : 15362/28 useful/useless nets, 9026/0 useful/useless insts
+SYN-1016 : Merged 498 instances.
+SYN-2571 : Optimize after map_dsp, round 1, 500 better
+SYN-2571 : Optimize after map_dsp, round 2
+SYN-2571 : Optimize after map_dsp, round 2, 0 better
+SYN-1001 : Throwback 37 control mux instances
+SYN-1001 : Convert 153 adder
+SYN-1001 : Optimize 3 less-than instances
+SYN-2501 : Optimize round 1
+SYN-1032 : 14192/2246 useful/useless nets, 8576/274 useful/useless insts
+SYN-1016 : Merged 82 instances.
+SYN-2501 : Optimize round 1, 2831 better
+SYN-2501 : Optimize round 2
+SYN-2501 : Optimize round 2, 0 better
+SYN-2501 : Map 839 macro adder
+SYN-3001 : Mapper mapped 15 instances into 1 LUTs, name keeping = 100%.
+SYN-3001 : Mapper mapped 15 instances into 1 LUTs, name keeping = 100%.
+SYN-3001 : Mapper mapped 15 instances into 1 LUTs, name keeping = 100%.
+SYN-3001 : Mapper mapped 15 instances into 1 LUTs, name keeping = 100%.
+SYN-3001 : Mapper mapped 15 instances into 1 LUTs, name keeping = 100%.
+SYN-3001 : Mapper mapped 15 instances into 1 LUTs, name keeping = 100%.
+SYN-3001 : Mapper mapped 15 instances into 1 LUTs, name keeping = 100%.
+SYN-3001 : Mapper mapped 15 instances into 1 LUTs, name keeping = 100%.
+SYN-2501 : Inferred 7 ROM instances
+SYN-1019 : Optimized 982 mux instances.
+SYN-1016 : Merged 1414 instances.
+SYN-1032 : 26994/2675 useful/useless nets, 21283/4 useful/useless insts
+SYN-3001 : Running gate level optimization.
+SYN-2581 : Mapping with K=5, #lut = 6212 (3.65), #lev = 19 (5.72)
+SYN-2551 : Post LUT mapping optimization.
+SYN-2581 : Mapping with K=5, #lut = 6212 (3.65), #lev = 19 (5.72)
+SYN-3001 : Logic optimization runtime opt =   0.93 sec, map =   0.00 sec
+SYN-3001 : Mapper mapped 11231 instances into 6232 LUTs, name keeping = 61%.
+SYN-3001 : Mapper removed 5 lut buffers
+RUN-1002 : start command "report_area -file test_gate.area"
+RUN-1001 : standard
+***Report Model: TOP Device: EG4S20BG256***
+
+IO Statistics
+#IO                        57
+  #input                   26
+  #output                  31
+  #inout                    0
+
+LUT Statistics
+#Total_luts             14052
+  #lut4                  5728
+  #lut5                   506
+  #lut6                     0
+  #lut5_mx41                0
+  #lut4_alu1b            7818
+
+Utilization Statistics
+#lut                    14052   out of  19600   71.69%
+#reg                     1087   out of  19600    5.55%
+#le                         0
+#dsp                        6   out of     29   20.69%
+#bram                      18   out of     64   28.12%
+  #bram9k                  18
+  #fifo9k                   0
+#bram32k                    0   out of     16    0.00%
+#dram                    1024
+#pad                       57   out of    188   30.32%
+  #ireg                    15
+  #oreg                    14
+  #treg                     0
+#pll                        2   out of      4   50.00%
+
+Report Hierarchy Area:
++------------------------------------------------------------------------------------+
+|Instance              |Module          |lut     |ripple  |seq     |bram    |dsp     |
++------------------------------------------------------------------------------------+
+|top                   |TOP             |6234    |7818    |1116    |18      |6       |
+|  AD9248_inst         |AD9248          |0       |0       |0       |0       |0       |
+|  MIN_MAX_inst        |MIN_MAX         |11      |58      |80      |0       |0       |
+|  U_DAC               |DAC904          |362     |1144    |465     |7       |2       |
+|    My_PLL0           |PLL0            |1       |0       |0       |0       |0       |
+|    Voice_Uart_key    |uart_rx         |63      |17      |42      |0       |0       |
+|    u_Fre_ControlWord |Fre_ControlWord |116     |598     |124     |0       |0       |
+|      u_Key_Delay     |Key_Delay       |1       |134     |65      |0       |0       |
+|    u_ROM_Addr_Add    |ROM_Addr_Add    |0       |60      |59      |0       |0       |
+|    u_Rom_SineData    |Rom_SineData    |0       |0       |0       |7       |0       |
+|    u_Sel_WaveType    |Sel_WaveType    |144     |291     |166     |0       |2       |
+|      u_Key_Delay     |Key_Delay       |1       |134     |65      |0       |0       |
+|      u_Key_Delay_Amp |Key_Delay       |1       |134     |65      |0       |0       |
+|    u_Translation     |Translation     |38      |166     |74      |0       |0       |
+|      u_Key_Delay     |Key_Delay       |1       |134     |65      |0       |0       |
+|  VGA_xians5_inst     |VGA_xians5      |4773    |2898    |266     |11      |2       |
+|    u_Rom_VGA         |ROM_VGA         |0       |0       |0       |1       |0       |
+|    u_Rom_Word        |ROM_Word        |0       |0       |0       |10      |0       |
+|  clk_gen_inst1       |clk_gen         |0       |0       |0       |0       |0       |
+|  freq1_inst          |freq1           |1042    |3573    |230     |0       |2       |
+|  trigger1_inst       |trigger1        |15      |27      |26      |0       |0       |
+|  vga_ctrl_inst       |VGA_ctrl        |21      |118     |20      |0       |0       |
++------------------------------------------------------------------------------------+
+
+SYN-1001 : Packing model "TOP" ...
+SYN-4010 : Pack lib has 58 rtl pack models with 25 top pack blocks
+SYN-1014 : Optimize round 1
+SYN-1015 : Optimize round 1, 0 better
+SYN-4002 : Packing 1087 DFF/LATCH to SEQ ...
+SYN-4009 : Pack 167 carry chain into lslice
+SYN-4007 : Packing 3899 adder to BLE ...
+SYN-4008 : Packed 3899 adder and 16 SEQ to BLE.
+SYN-4007 : Packing 0 gate4 to BLE ...
+SYN-4008 : Packed 0 gate4 and 0 SEQ to BLE.
+SYN-4012 : Packed 0 FxMUX
+SYN-4013 : Packed 1024 DRAM and 0 SEQ.
+RUN-1003 : finish command "optimize_gate -maparea test_gate.area" in  6.096709s wall, 5.921875s user + 0.125000s system = 6.046875s CPU (99.2%)
+
+RUN-1004 : used memory is 328 MB, reserved memory is 299 MB, peak memory is 328 MB
+RUN-1002 : start command "legalize_phy_inst"
+SYN-1011 : Flatten model TOP
+RUN-1002 : start command "export_db test_gate.db"
+RUN-1001 : Exported /
+RUN-1001 : Exported flow parameters
+RUN-1001 : Exported libs
+RUN-1001 : Exported entities
+RUN-1001 : Exported ports
+RUN-1001 : Exported pins
+RUN-1001 : Exported instances
+RUN-1001 : Exported nets
+RUN-1001 : Exported buses
+RUN-1001 : Exported models
+RUN-1001 : Exported congestions
+RUN-1001 : Exported violations
+RUN-1001 : Exported IO constraints
+RUN-1001 : Exported Inst constraints
+RUN-1003 : finish command "export_db test_gate.db" in  1.194274s wall, 1.812500s user + 0.031250s system = 1.843750s CPU (154.4%)
+
+RUN-1004 : used memory is 340 MB, reserved memory is 312 MB, peak memory is 427 MB
+RUN-1002 : start command "backup_run_log run.log ../.logs/syn_1/td_20251104_184117.log"

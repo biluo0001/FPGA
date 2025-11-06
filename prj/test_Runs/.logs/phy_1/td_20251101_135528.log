@@ -1,0 +1,1277 @@
+============================================================
+   Tang Dynasty, V5.6.71036
+      Copyright (c) 2012-2023 Anlogic Inc.
+   Executable = D:/Anlogic/TD5.6.2/bin/td.exe
+   Built at =   20:34:38 Mar 21 2023
+   Run by =     25495
+   Run Date =   Sat Nov  1 13:55:28 2025
+
+   Run on =     13079006032
+============================================================
+RUN-1002 : start command "open_project test.prj"
+RUN-1001 : Print Global Property
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :        Parameters        |  Settings  |  Default Values  |  Note  
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :          message         |  standard  |     standard     |        
+RUN-1001 :   mixed_pack_place_flow  |     on     |        on        |        
+RUN-1001 :        qor_monitor       |    off     |       off        |        
+RUN-1001 :        syn_ip_flow       |    off     |       off        |        
+RUN-1001 :          thread          |    auto    |       auto       |        
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 : Print Design Property
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :        Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :   default_reg_initial   |    auto    |       auto       |        
+RUN-1001 :        infer_add        |     on     |        on        |        
+RUN-1001 :        infer_fsm        |    off     |       off        |        
+RUN-1001 :        infer_mult       |     on     |        on        |        
+RUN-1001 :        infer_ram        |     on     |        on        |        
+RUN-1001 :        infer_reg        |     on     |        on        |        
+RUN-1001 :   infer_reg_init_value  |     on     |        on        |        
+RUN-1001 :        infer_rom        |     on     |        on        |        
+RUN-1001 :      infer_shifter      |     on     |        on        |        
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 : Print Rtl Property
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :        Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :       compress_add      |   ripple   |      ripple      |        
+RUN-1001 :        elf_sload        |    off     |       off        |        
+RUN-1001 :       fix_undriven      |     0      |        0         |        
+RUN-1001 :         flatten         |    off     |       off        |        
+RUN-1001 :       gate_sharing      |     on     |        on        |        
+RUN-1001 :    hdl_warning_level    |   normal   |      normal      |        
+RUN-1001 :   impl_internal_tribuf  |     on     |        on        |        
+RUN-1001 :      impl_set_reset     |     on     |        on        |        
+RUN-1001 :        infer_gsr        |    off     |       off        |        
+RUN-1001 :      keep_hierarchy     |    auto    |       auto       |        
+RUN-1001 :        max_fanout       |    9999    |       9999       |        
+RUN-1001 :      max_oh2bin_len     |     10     |        10        |        
+RUN-1001 :       merge_equal       |     on     |        on        |        
+RUN-1001 :       merge_equiv       |     on     |        on        |        
+RUN-1001 :        merge_mux        |    off     |       off        |        
+RUN-1001 :     min_control_set     |     8      |        8         |        
+RUN-1001 :      min_ripple_len     |    auto    |       auto       |        
+RUN-1001 :       oh2bin_ratio      |    0.08    |       0.08       |        
+RUN-1001 :     opt_adder_fanout    |     on     |        on        |        
+RUN-1001 :        opt_arith        |     on     |        on        |        
+RUN-1001 :       opt_big_gate      |    off     |       off        |        
+RUN-1001 :        opt_const        |     on     |        on        |        
+RUN-1001 :      opt_const_mult     |     on     |        on        |        
+RUN-1001 :       opt_lessthan      |     on     |        on        |        
+RUN-1001 :         opt_mux         |    off     |       off        |        
+RUN-1001 :         opt_ram         |    high    |       high       |        
+RUN-1001 :      rtl_sim_model      |    off     |       off        |        
+RUN-1001 :         seq_syn         |     on     |        on        |        
+RUN-1001 : --------------------------------------------------------------
+HDL-1007 : analyze verilog file ../../al_ip/IDDR.v
+HDL-1007 : analyze verilog file ../../al_ip/clk_gen.v
+HDL-1007 : undeclared symbol 'open', assumed default net type 'wire' in ../../al_ip/clk_gen.v(71)
+HDL-1007 : analyze verilog file ../../al_ip/FIFO1.v
+HDL-1007 : analyze verilog file ../../al_ip/PLL0.v
+HDL-1007 : undeclared symbol 'PLL0_open36', assumed default net type 'wire' in ../../al_ip/PLL0.v(78)
+HDL-1007 : undeclared symbol 'PLL0_open44', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open43', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open42', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open41', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open40', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open39', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open38', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open37', assumed default net type 'wire' in ../../al_ip/PLL0.v(84)
+HDL-1007 : undeclared symbol 'PLL0_open47', assumed default net type 'wire' in ../../al_ip/PLL0.v(86)
+HDL-1007 : undeclared symbol 'PLL0_open46', assumed default net type 'wire' in ../../al_ip/PLL0.v(86)
+HDL-1007 : undeclared symbol 'PLL0_open45', assumed default net type 'wire' in ../../al_ip/PLL0.v(86)
+HDL-1007 : analyze verilog file ../../al_ip/Rom_SineData.v
+HDL-1007 : analyze verilog file ../../TOP.v
+HDL-1007 : undeclared symbol 'V', assumed default net type 'wire' in ../../TOP.v(39)
+HDL-1007 : undeclared symbol 'data_valid_A', assumed default net type 'wire' in ../../TOP.v(102)
+HDL-1007 : undeclared symbol 'rms_value_A', assumed default net type 'wire' in ../../TOP.v(103)
+HDL-1007 : undeclared symbol 'rms_valid_A', assumed default net type 'wire' in ../../TOP.v(104)
+HDL-1007 : undeclared symbol 'data_valid_B', assumed default net type 'wire' in ../../TOP.v(111)
+HDL-1007 : undeclared symbol 'rms_value_B', assumed default net type 'wire' in ../../TOP.v(112)
+HDL-1007 : undeclared symbol 'rms_valid_B', assumed default net type 'wire' in ../../TOP.v(113)
+HDL-1007 : undeclared symbol 'CHA_DATA_1', assumed default net type 'wire' in ../../TOP.v(121)
+HDL-1007 : undeclared symbol 'empty_flag_1', assumed default net type 'wire' in ../../TOP.v(124)
+HDL-1007 : undeclared symbol 'full_flag_1', assumed default net type 'wire' in ../../TOP.v(125)
+HDL-1007 : undeclared symbol 'rgb_valid', assumed default net type 'wire' in ../../TOP.v(147)
+HDL-1007 : undeclared symbol 'trigger_condition', assumed default net type 'wire' in ../../TOP.v(186)
+HDL-1007 : undeclared symbol 'freq_hz', assumed default net type 'wire' in ../../TOP.v(196)
+HDL-1007 : undeclared symbol 'valid', assumed default net type 'wire' in ../../TOP.v(197)
+HDL-1007 : analyze verilog file ../../AD9248.v
+HDL-5007 WARNING: /* is inside a comment in ../../AD9248.v(67)
+HDL-1007 : analyze verilog file ../../rms_calculator.v
+HDL-1007 : analyze verilog file ../../VGA_ctrl.v
+HDL-5007 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in ../../VGA_ctrl.v(36)
+HDL-1007 : analyze verilog file ../../uart_rx.v
+HDL-1007 : analyze verilog file ../../trigger1.v
+HDL-1007 : analyze verilog file ../../MIN_MAX.v
+HDL-1007 : analyze verilog file ../../VGA_xian5.v
+HDL-5007 WARNING: data object 'char_rom' is already declared in ../../VGA_xian5.v(138)
+HDL-1007 : previous declaration of 'char_rom' is from here in ../../VGA_xian5.v(108)
+HDL-5007 WARNING: second declaration of 'char_rom' is ignored in ../../VGA_xian5.v(138)
+HDL-1007 : analyze verilog file ../../freq.v
+HDL-1007 : analyze verilog file ../../DAC/Fre_ControlWord.v
+HDL-1007 : analyze verilog file ../../DAC/Key_Delay.v
+HDL-1007 : analyze verilog file ../../DAC/ROM_Addr_Add.v
+HDL-1007 : analyze verilog file ../../DAC/Sel_WaveType.v
+HDL-1007 : undeclared symbol 'Key_Out1', assumed default net type 'wire' in ../../DAC/Sel_WaveType.v(56)
+HDL-1007 : analyze verilog file ../../DAC/Translation.v
+HDL-1007 : analyze verilog file ../../DAC/uart_rx.v
+HDL-5007 WARNING: overwrite current module 'uart_rx' in ../../DAC/uart_rx.v(1)
+HDL-1007 : previous definition of design element 'uart_rx' is here in ../../uart_rx.v(1)
+RUN-1001 : Project manager successfully analyzed 20 source files.
+RUN-1002 : start command "import_device eagle_s20.db -package EG4S20BG256"
+ARC-1001 : Device Initialization.
+ARC-1001 : ------------------------------------------------------------------
+ARC-1001 :            OPTION            |          IO          |   SETTING   
+ARC-1001 : ------------------------------------------------------------------
+ARC-1001 :   cso_b/cclk/mosi/miso/dout  |  T3/R11/T10/P10/S11  |    gpio    
+ARC-1001 :             done             |         P13          |    gpio    
+ARC-1001 :           program_b          |          T2          |  dedicate  
+ARC-1001 :        tdi/tms/tck/tdo       |   C12/A15/C14/E14    |  dedicate  
+ARC-1001 : ------------------------------------------------------------------
+ARC-1004 : Device setting, marked 5 dedicate IOs in total.
+RUN-1002 : start command "import_db ../syn_1/test_gate.db"
+RUN-1001 : Importing database generated by Tang Dynasty, V5.6.71036.
+RUN-1001 : Database version number 46146.
+RUN-1001 : Import flow parameters
+RUN-1001 : Import IO constraints
+RUN-1001 : Import Inst constraints
+RUN-1001 : Import design success TD_VERSION=5.6.71036 , DB_VERSION=46146
+RUN-1003 : finish command "import_db ../syn_1/test_gate.db" in  3.038900s wall, 2.687500s user + 0.218750s system = 2.906250s CPU (95.6%)
+
+RUN-1004 : used memory is 618 MB, reserved memory is 606 MB, peak memory is 635 MB
+RUN-1002 : start command "config_chipwatcher ../../Debuge/..........TEST_bak_bak_bak_bak_bak_bak_bak_bak_bak_bak.cwc -dir "
+RUN-1002 : start command "legalize_phy_inst"
+SYN-1011 : Flatten model TOP
+KIT-1004 : ChipWatcher: import watcher inst auto_chipwatcher_0 completed, there are 1 view nodes, 14 trigger nets, 14 data nets.
+KIT-1004 : Chipwatcher code = 0010001111011101
+RUN-1002 : start command "compile_watcher"
+RUN-1002 : start command "read_verilog -no_sch -dir D:/Anlogic/TD5.6.2/cw/ -file test_watcherInst.sv -lib cw -top CW_TOP_WRAPPER"
+HDL-1007 : analyze verilog file D:/Anlogic/TD5.6.2/cw\bus_det.v
+HDL-1007 : analyze verilog file D:/Anlogic/TD5.6.2/cw\bus_top.sv
+HDL-1007 : analyze verilog file D:/Anlogic/TD5.6.2/cw\cfg_int.v
+HDL-1007 : analyze verilog file D:/Anlogic/TD5.6.2/cw\cwc_cfg_int.v
+HDL-1007 : analyze verilog file D:/Anlogic/TD5.6.2/cw\cwc_top.sv
+HDL-1007 : analyze verilog file D:/Anlogic/TD5.6.2/cw\detect_bus.v
+HDL-1007 : analyze verilog file D:/Anlogic/TD5.6.2/cw\detect_non_bus.v
+HDL-1007 : analyze verilog file D:/Anlogic/TD5.6.2/cw\emb_ctrl.v
+HDL-1007 : analyze verilog file D:/Anlogic/TD5.6.2/cw\register.v
+HDL-1007 : analyze verilog file D:/Anlogic/TD5.6.2/cw\tap.v
+HDL-1007 : analyze verilog file D:/Anlogic/TD5.6.2/cw\trigger.sv
+HDL-1007 : analyze verilog file test_watcherInst.sv
+HDL-1007 : elaborate module CW_TOP_WRAPPER in test_watcherInst.sv(1)
+HDL-1007 : elaborate module cwc_top(BUS_NUM=1,BUS_DIN_NUM=14,BUS_CTRL_NUM=32,BUS_WIDTH='{32'sb01110},BUS_DIN_POS='{32'sb0},BUS_CTRL_POS='{32'sb0}) in D:/Anlogic/TD5.6.2/cw\cwc_top.sv(21)
+HDL-1007 : elaborate module cwc_cfg_int(CTRL_REG_LEN=54) in D:/Anlogic/TD5.6.2/cw\cwc_cfg_int.v(21)
+HDL-1007 : elaborate module register(CTRL_REG_LEN=54) in D:/Anlogic/TD5.6.2/cw\register.v(21)
+HDL-1007 : elaborate module tap in D:/Anlogic/TD5.6.2/cw\tap.v(21)
+HDL-1007 : elaborate module trigger(BUS_NUM=1,BUS_DIN_NUM=14,BUS_CTRL_NUM=32,BUS_WIDTH='{32'sb01110},BUS_DIN_POS='{32'sb0},BUS_CTRL_POS='{32'sb0}) in D:/Anlogic/TD5.6.2/cw\trigger.sv(21)
+HDL-1007 : elaborate module bus_top(BUS_NODE_NUM=1,BUS_DIN_NUM=14,BUS_CTRL_NUM=32,BUS_WIDTH='{32'sb01110},BUS_DIN_POS='{32'sb0},BUS_CTRL_POS='{32'sb0}) in D:/Anlogic/TD5.6.2/cw\bus_top.sv(22)
+HDL-1007 : elaborate module bus_det(BUS_WIDTH=32'sb01110) in D:/Anlogic/TD5.6.2/cw\bus_det.v(21)
+HDL-1007 : elaborate module emb_ctrl in D:/Anlogic/TD5.6.2/cw\emb_ctrl.v(21)
+HDL-1200 : Current top model is CW_TOP_WRAPPER
+HDL-1100 : Inferred 0 RAMs.
+RUN-1002 : start command "force_keep -a auto_chipwatcher_0_logicbram"
+RUN-1002 : start command "optimize_rtl -no_sch"
+RUN-1001 : Open license file D:/Anlogic/TD5.6.2/license/Anlogic.lic
+RUN-1001 : Print Global Property
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :        Parameters        |  Settings  |  Default Values  |  Note  
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :          message         |  standard  |     standard     |        
+RUN-1001 :   mixed_pack_place_flow  |     on     |        on        |        
+RUN-1001 :        qor_monitor       |    off     |       off        |        
+RUN-1001 :        syn_ip_flow       |    off     |       off        |        
+RUN-1001 :          thread          |    auto    |       auto       |        
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 : Print Rtl Property
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :        Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :       compress_add      |   ripple   |      ripple      |        
+RUN-1001 :        elf_sload        |    off     |       off        |        
+RUN-1001 :       fix_undriven      |     0      |        0         |        
+RUN-1001 :         flatten         |    off     |       off        |        
+RUN-1001 :       gate_sharing      |     on     |        on        |        
+RUN-1001 :    hdl_warning_level    |   normal   |      normal      |        
+RUN-1001 :   impl_internal_tribuf  |     on     |        on        |        
+RUN-1001 :      impl_set_reset     |     on     |        on        |        
+RUN-1001 :        infer_gsr        |    off     |       off        |        
+RUN-1001 :      keep_hierarchy     |    auto    |       auto       |        
+RUN-1001 :        max_fanout       |    9999    |       9999       |        
+RUN-1001 :      max_oh2bin_len     |     10     |        10        |        
+RUN-1001 :       merge_equal       |     on     |        on        |        
+RUN-1001 :       merge_equiv       |     on     |        on        |        
+RUN-1001 :        merge_mux        |    off     |       off        |        
+RUN-1001 :     min_control_set     |     8      |        8         |        
+RUN-1001 :      min_ripple_len     |    auto    |       auto       |        
+RUN-1001 :       oh2bin_ratio      |    0.08    |       0.08       |        
+RUN-1001 :     opt_adder_fanout    |     on     |        on        |        
+RUN-1001 :        opt_arith        |     on     |        on        |        
+RUN-1001 :       opt_big_gate      |    off     |       off        |        
+RUN-1001 :        opt_const        |     on     |        on        |        
+RUN-1001 :      opt_const_mult     |     on     |        on        |        
+RUN-1001 :       opt_lessthan      |     on     |        on        |        
+RUN-1001 :         opt_mux         |    off     |       off        |        
+RUN-1001 :         opt_ram         |    high    |       high       |        
+RUN-1001 :      rtl_sim_model      |    off     |       off        |        
+RUN-1001 :         seq_syn         |     on     |        on        |        
+RUN-1001 : --------------------------------------------------------------
+SYN-1012 : SanityCheck: Model "TOP"
+SYN-1012 : SanityCheck: Model "CW_TOP_WRAPPER"
+SYN-1012 : SanityCheck: Model "cwc_top(BUS_NUM=1,BUS_DIN_NUM=14,BUS_CTRL_NUM=32,BUS_WIDTH='{32'sb01110},BUS_DIN_POS='{32'sb0},BUS_CTRL_POS='{32'sb0})"
+SYN-1012 : SanityCheck: Model "cwc_cfg_int(CTRL_REG_LEN=54)"
+SYN-1012 : SanityCheck: Model "register(CTRL_REG_LEN=54)"
+SYN-1012 : SanityCheck: Model "tap"
+SYN-1012 : SanityCheck: Model "trigger(BUS_NUM=1,BUS_DIN_NUM=14,BUS_CTRL_NUM=32,BUS_WIDTH='{32'sb01110},BUS_DIN_POS='{32'sb0},BUS_CTRL_POS='{32'sb0})"
+SYN-1012 : SanityCheck: Model "bus_top(BUS_NODE_NUM=1,BUS_DIN_NUM=14,BUS_CTRL_NUM=32,BUS_WIDTH='{32'sb01110},BUS_DIN_POS='{32'sb0},BUS_CTRL_POS='{32'sb0})"
+SYN-1012 : SanityCheck: Model "bus_det(BUS_WIDTH=32'sb01110)"
+SYN-1012 : SanityCheck: Model "emb_ctrl"
+SYN-1011 : Flatten model TOP
+SYN-1032 : 25697/7 useful/useless nets, 12296/2 useful/useless insts
+SYN-1016 : Merged 29 instances.
+SYN-1032 : 25521/2 useful/useless nets, 12120/2 useful/useless insts
+SYN-1032 : 25517/4 useful/useless nets, 12554/4 useful/useless insts
+SYN-1014 : Optimize round 1
+SYN-1032 : 25501/16 useful/useless nets, 12542/12 useful/useless insts
+SYN-1021 : Optimized 1 onehot mux instances.
+SYN-1020 : Optimized 1 distributor mux.
+SYN-1019 : Optimized 1 mux instances.
+SYN-1015 : Optimize round 1, 244 better
+SYN-1014 : Optimize round 2
+SYN-1032 : 25359/15 useful/useless nets, 12400/16 useful/useless insts
+SYN-1015 : Optimize round 2, 32 better
+SYN-1014 : Optimize round 1
+SYN-1015 : Optimize round 1, 0 better
+RUN-1003 : finish command "optimize_rtl -no_sch" in  1.059728s wall, 0.984375s user + 0.031250s system = 1.015625s CPU (95.8%)
+
+RUN-1004 : used memory is 638 MB, reserved memory is 623 MB, peak memory is 640 MB
+RUN-1002 : start command "optimize_gate -no_sch"
+RUN-1001 : Open license file D:/Anlogic/TD5.6.2/license/Anlogic.lic
+RUN-1001 : Print Global Property
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :        Parameters        |  Settings  |  Default Values  |  Note  
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :          message         |  standard  |     standard     |        
+RUN-1001 :   mixed_pack_place_flow  |     on     |        on        |        
+RUN-1001 :        qor_monitor       |    off     |       off        |        
+RUN-1001 :        syn_ip_flow       |    off     |       off        |        
+RUN-1001 :          thread          |    auto    |       auto       |        
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 : Print Gate Property
+RUN-1001 : ------------------------------------------------------------------
+RUN-1001 :          Parameters         |  Settings  |  Default Values  |  Note  
+RUN-1001 : ------------------------------------------------------------------
+RUN-1001 :         cascade_dsp         |    off     |       off        |        
+RUN-1001 :         cascade_eram        |    off     |       off        |        
+RUN-1001 :        gate_sim_model       |    off     |       off        |        
+RUN-1001 :        map_sim_model        |    off     |       off        |        
+RUN-1001 :         map_strategy        |     1      |        1         |        
+RUN-1001 :           opt_area          |   medium   |      medium      |        
+RUN-1001 :          opt_timing         |    auto    |       auto       |        
+RUN-1001 :         pack_effort         |   medium   |      medium      |        
+RUN-1001 :      pack_lslice_ripple     |     on     |        on        |        
+RUN-1001 :   pack_lslice_ripple_ratio  |    0.5     |       0.5        |        
+RUN-1001 :        pack_seq_in_io       |    auto    |       auto       |        
+RUN-1001 :        ph1_mux_ratio        |    1.0     |       1.0        |        
+RUN-1001 :            report           |  standard  |     standard     |        
+RUN-1001 :           retiming          |    off     |       off        |        
+RUN-1001 : ------------------------------------------------------------------
+SYN-2001 : Map 55 IOs to PADs
+RUN-1002 : start command "update_pll_param -module TOP"
+SYN-2501 : Processed 0 LOGIC_BUF instances.
+SYN-2512 : LOGIC BRAM "auto_chipwatcher_0_logicbram"
+SYN-2571 : Optimize after map_dsp, round 1
+SYN-2571 : Optimize after map_dsp, round 1, 0 better
+SYN-1001 : Throwback 3 control mux instances
+SYN-2501 : Optimize round 1
+SYN-1016 : Merged 14 instances.
+SYN-2501 : Optimize round 1, 28 better
+SYN-2501 : Optimize round 2
+SYN-2501 : Optimize round 2, 0 better
+SYN-2501 : Map 12 macro adder
+SYN-1019 : Optimized 5 mux instances.
+SYN-1016 : Merged 9 instances.
+SYN-1032 : 25693/2 useful/useless nets, 12737/1 useful/useless insts
+SYN-3001 : Running gate level optimization.
+SYN-2581 : Mapping with K=5, #lut = 143 (3.73), #lev = 6 (1.89)
+SYN-2551 : Post LUT mapping optimization.
+SYN-2581 : Mapping with K=5, #lut = 161 (3.80), #lev = 5 (1.88)
+SYN-3001 : Logic optimization runtime opt =   0.01 sec, map =   0.00 sec
+SYN-3001 : Mapper mapped 316 instances into 161 LUTs, name keeping = 75%.
+SYN-1001 : Packing model "TOP" ...
+SYN-4010 : Pack lib has 57 rtl pack models with 25 top pack blocks
+SYN-1014 : Optimize round 1
+SYN-1015 : Optimize round 1, 0 better
+SYN-4002 : Packing 213 DFF/LATCH to SEQ ...
+SYN-4009 : Pack 6 carry chain into lslice
+SYN-4007 : Packing 101 adder to BLE ...
+SYN-4008 : Packed 101 adder and 0 SEQ to BLE.
+SYN-4007 : Packing 0 gate4 to BLE ...
+SYN-4008 : Packed 0 gate4 and 0 SEQ to BLE.
+SYN-4012 : Packed 0 FxMUX
+RUN-1002 : start command "legalize_phy_inst"
+SYN-1011 : Flatten model TOP
+KIT-1004 : Compile Chipwatcher: Clear obsolete physical data.
+RUN-1003 : finish command "compile_watcher" in  1.938171s wall, 1.812500s user + 0.078125s system = 1.890625s CPU (97.5%)
+
+RUN-1004 : used memory is 641 MB, reserved memory is 624 MB, peak memory is 644 MB
+RUN-1002 : start command "place"
+RUN-1001 : Open license file D:/Anlogic/TD5.6.2/license/Anlogic.lic
+RUN-1001 : Print Global Property
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :        Parameters        |  Settings  |  Default Values  |  Note  
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :          message         |  standard  |     standard     |        
+RUN-1001 :   mixed_pack_place_flow  |     on     |        on        |        
+RUN-1001 :        qor_monitor       |    off     |       off        |        
+RUN-1001 :        syn_ip_flow       |    off     |       off        |        
+RUN-1001 :          thread          |    auto    |       auto       |        
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 : Print Place Property
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :        Parameters       |  Settings  |  Default Values  |  Note  
+RUN-1001 : --------------------------------------------------------------
+RUN-1001 :      detailed_place     |     on     |        on        |        
+RUN-1001 :          effort         |   medium   |      medium      |        
+RUN-1001 :         fix_hold        |    off     |       off        |        
+RUN-1001 :       legalization      |    ori     |       ori        |        
+RUN-1001 :      new_spreading      |     on     |        on        |        
+RUN-1001 :        opt_timing       |   medium   |      medium      |        
+RUN-1001 :   post_clock_route_opt  |    off     |       off        |        
+RUN-1001 :       pr_strategy       |     1      |        1         |        
+RUN-1001 :        relaxation       |    1.00    |       1.00       |        
+RUN-1001 :         retiming        |    off     |       off        |        
+RUN-1001 : --------------------------------------------------------------
+PHY-3001 : Placer runs in 20 thread(s).
+RUN-1002 : start command "legalize_phy_inst"
+SYN-1011 : Flatten model TOP
+SYN-5055 WARNING: The kept net MIN_MAX_inst/adc_data[13] will be merged to another kept net AD9248_inst/CHA_DATA[13]
+SYN-5055 WARNING: The kept net MIN_MAX_inst/adc_data[12] will be merged to another kept net AD9248_inst/CHA_DATA[12]
+SYN-5055 WARNING: The kept net MIN_MAX_inst/adc_data[11] will be merged to another kept net AD9248_inst/CHA_DATA[11]
+SYN-5055 WARNING: The kept net MIN_MAX_inst/adc_data[10] will be merged to another kept net AD9248_inst/CHA_DATA[10]
+SYN-5055 WARNING: The kept net MIN_MAX_inst/adc_data[9] will be merged to another kept net AD9248_inst/CHA_DATA[9]
+SYN-5055 WARNING: The kept net MIN_MAX_inst/adc_data[8] will be merged to another kept net AD9248_inst/CHA_DATA[8]
+SYN-5055 WARNING: The kept net MIN_MAX_inst/adc_data[7] will be merged to another kept net AD9248_inst/CHA_DATA[7]
+SYN-5055 WARNING: The kept net MIN_MAX_inst/adc_data[6] will be merged to another kept net AD9248_inst/CHA_DATA[6]
+SYN-5055 WARNING: The kept net MIN_MAX_inst/adc_data[5] will be merged to another kept net AD9248_inst/CHA_DATA[5]
+SYN-5055 WARNING: The kept net MIN_MAX_inst/adc_data[4] will be merged to another kept net AD9248_inst/CHA_DATA[4]
+SYN-5055 Similar messages will be suppressed.
+RUN-1002 : start command "phys_opt -simplify_lut"
+SYN-4016 : Net Dac_Clk_dup_1 driven by BUFG (0 clock/control pins, 2 other pins).
+SYN-4016 : Net VGA_xians5_inst/clk driven by BUFG (1360 clock/control pins, 1 other pins).
+SYN-4016 : Net config_inst_syn_10 driven by BUFG (127 clock/control pins, 0 other pins).
+SYN-4027 : Net Clk_180M is clkc1 of pll My_PLL0/pll_inst.
+SYN-4019 : Net Adc_Clk_A_dup_1 is refclk of pll My_PLL0/pll_inst.
+SYN-4020 : Net Adc_Clk_A_dup_1 is fbclk of pll My_PLL0/pll_inst.
+SYN-4019 : Net Adc_Clk_A_dup_1 is refclk of pll clk_gen_inst1/pll_inst.
+SYN-4020 : Net Adc_Clk_A_dup_1 is fbclk of pll clk_gen_inst1/pll_inst.
+SYN-4024 : Net "u_Fre_ControlWord/Fre_n1" drives clk pins.
+SYN-4024 : Net "u_Translation/Key_Out" drives clk pins.
+SYN-4024 : Net "u_Sel_WaveType/u_Key_Delay_Amp/Key_O" drives clk pins.
+SYN-4024 : Net "u_Sel_WaveType/Key_Out1_n" drives clk pins.
+SYN-4025 : Tag rtl::Net Adc_Clk_A_dup_1 as clock net
+SYN-4025 : Tag rtl::Net Clk_180M as clock net
+SYN-4025 : Tag rtl::Net Dac_Clk_dup_1 as clock net
+SYN-4025 : Tag rtl::Net VGA_xians5_inst/clk as clock net
+SYN-4025 : Tag rtl::Net config_inst_syn_10 as clock net
+SYN-4025 : Tag rtl::Net u_Fre_ControlWord/Fre_n1 as clock net
+SYN-4025 : Tag rtl::Net u_Sel_WaveType/Key_Out1_n as clock net
+SYN-4025 : Tag rtl::Net u_Sel_WaveType/u_Key_Delay_Amp/Key_O as clock net
+SYN-4025 : Tag rtl::Net u_Translation/Key_Out as clock net
+SYN-4026 : Tagged 9 rtl::Net as clock net
+SYN-4015 : Create BUFG instance for clk Net u_Fre_ControlWord/Fre_n1 to drive 58 clock pins.
+SYN-4015 : Create BUFG instance for clk Net u_Translation/Key_Out to drive 8 clock pins.
+SYN-4015 : Create BUFG instance for clk Net u_Sel_WaveType/u_Key_Delay_Amp/Key_O to drive 4 clock pins.
+SYN-4015 : Create BUFG instance for clk Net u_Sel_WaveType/Key_Out1_n to drive 2 clock pins.
+PHY-1001 : Populate physical database on model TOP.
+RUN-1001 : There are total 12436 instances
+RUN-0007 : 6922 luts, 1009 seqs, 3054 mslices, 1367 lslices, 55 pads, 11 brams, 6 dsps
+RUN-1001 : There are total 25392 nets
+RUN-1001 : 15665 nets have 2 pins
+RUN-1001 : 8781 nets have [3 - 5] pins
+RUN-1001 : 558 nets have [6 - 10] pins
+RUN-1001 : 178 nets have [11 - 20] pins
+RUN-1001 : 148 nets have [21 - 99] pins
+RUN-1001 : 62 nets have 100+ pins
+RUN-1001 : Report Control nets information:
+RUN-1001 : DFF Distribution
+RUN-1001 : ----------------------------------
+RUN-1001 :   CE   |  SSR  |  ASR  |  DFF Count  
+RUN-1001 : ----------------------------------
+RUN-1001 :   No   |  No   |  No   |     17      
+RUN-1001 :   No   |  No   |  Yes  |     403     
+RUN-1001 :   No   |  Yes  |  No   |     317     
+RUN-1001 :   Yes  |  No   |  No   |      0      
+RUN-1001 :   Yes  |  No   |  Yes  |     272     
+RUN-1001 :   Yes  |  Yes  |  No   |      0      
+RUN-1001 : ----------------------------------
+RUN-0007 : Control Group Statistic
+RUN-0007 : ---------------------------
+RUN-0007 :   #CLK  |  #CE  |  #SSR/ASR  
+RUN-0007 : ---------------------------
+RUN-0007 :    8    |   8   |     10     
+RUN-0007 : ---------------------------
+RUN-0007 : Control Set = 25
+PHY-3001 : Initial placement ...
+PHY-3001 : design contains 12434 instances, 6922 luts, 1009 seqs, 4421 slices, 1233 macros(4421 instances: 3054 mslices 1367 lslices)
+PHY-3001 : Huge net VGA_xians5_inst/current_read_ptr_d1[3] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/current_read_ptr_d1[2] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/current_read_ptr_d1[1] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/current_read_ptr_d1[0] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/prev_read_ptr_d1[3] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/prev_read_ptr_d1[2] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/prev_read_ptr_d1[1] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/prev_read_ptr_d1[0] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/sample_counter[3] with 1028 pins
+PHY-3001 : Huge net VGA_xians5_inst/sample_counter[2] with 1028 pins
+PHY-3001 : Huge net VGA_xians5_inst/sample_counter[1] with 1028 pins
+PHY-3001 : Huge net VGA_xians5_inst/sample_counter[0] with 1028 pins
+PHY-0007 : Cell area utilization is 80%
+PHY-3001 : Global placement ...
+PHY-3001 : Initial: Len = 2.54409e+06
+PHY-3001 : Clustering ...
+PHY-3001 : Level 0 #clusters 12434.
+PHY-3001 : Level 1 #clusters 2308.
+PHY-3001 : End clustering;  0.072036s wall, 0.046875s user + 0.000000s system = 0.046875s CPU (65.1%)
+
+PHY-3001 : Run with size of 4
+PHY-3001 : Cell area utilization is 80%
+PHY-3001 : :::0::: Try harder cell spreading with beta_ = 0
+PHY-3002 : Step(1): len = 1.21176e+06, overlap = 819.156
+PHY-3002 : Step(2): len = 1.04862e+06, overlap = 1136.62
+PHY-3002 : Step(3): len = 689222, overlap = 1460.44
+PHY-3002 : Step(4): len = 579244, overlap = 1588
+PHY-3002 : Step(5): len = 451590, overlap = 1726.62
+PHY-3002 : Step(6): len = 379921, overlap = 1826.59
+PHY-3002 : Step(7): len = 300709, overlap = 1922.91
+PHY-3002 : Step(8): len = 257107, overlap = 1975.28
+PHY-3002 : Step(9): len = 214758, overlap = 2044.47
+PHY-3002 : Step(10): len = 189723, overlap = 2114.25
+PHY-3002 : Step(11): len = 162095, overlap = 2175.56
+PHY-3002 : Step(12): len = 147088, overlap = 2233.22
+PHY-3002 : Step(13): len = 129938, overlap = 2297.56
+PHY-3002 : Step(14): len = 120231, overlap = 2331.84
+PHY-3002 : Step(15): len = 108422, overlap = 2350.16
+PHY-3001 : :::1::: Try harder cell spreading with beta_ = 1.39329e-07
+PHY-3002 : Step(16): len = 114249, overlap = 2357.03
+PHY-3002 : Step(17): len = 143788, overlap = 2285.66
+PHY-3002 : Step(18): len = 141241, overlap = 2153.34
+PHY-3002 : Step(19): len = 146454, overlap = 2133.69
+PHY-3002 : Step(20): len = 130375, overlap = 2123
+PHY-3002 : Step(21): len = 128689, overlap = 2108.66
+PHY-3002 : Step(22): len = 119882, overlap = 2108.41
+PHY-3002 : Step(23): len = 118696, overlap = 2097.72
+PHY-3002 : Step(24): len = 112748, overlap = 2083.06
+PHY-3002 : Step(25): len = 114108, overlap = 2090.59
+PHY-3002 : Step(26): len = 111157, overlap = 2077.09
+PHY-3002 : Step(27): len = 111641, overlap = 2064.88
+PHY-3002 : Step(28): len = 109046, overlap = 2026.16
+PHY-3002 : Step(29): len = 109723, overlap = 2020.09
+PHY-3002 : Step(30): len = 104390, overlap = 2032.66
+PHY-3002 : Step(31): len = 104029, overlap = 2036.75
+PHY-3002 : Step(32): len = 101597, overlap = 2033.25
+PHY-3001 : :::2::: Try harder cell spreading with beta_ = 2.78657e-07
+PHY-3002 : Step(33): len = 112823, overlap = 2011.47
+PHY-3002 : Step(34): len = 125263, overlap = 1947.09
+PHY-3002 : Step(35): len = 125860, overlap = 1917.34
+PHY-3002 : Step(36): len = 126577, overlap = 1880.38
+PHY-3002 : Step(37): len = 123175, overlap = 1877.47
+PHY-3002 : Step(38): len = 123622, overlap = 1875.03
+PHY-3002 : Step(39): len = 122340, overlap = 1885.41
+PHY-3002 : Step(40): len = 123571, overlap = 1886.22
+PHY-3002 : Step(41): len = 120725, overlap = 1892.53
+PHY-3002 : Step(42): len = 121386, overlap = 1895.69
+PHY-3002 : Step(43): len = 118691, overlap = 1888.28
+PHY-3001 : :::3::: Try harder cell spreading with beta_ = 5.57315e-07
+PHY-3002 : Step(44): len = 129858, overlap = 1872.09
+PHY-3002 : Step(45): len = 141403, overlap = 1745.72
+PHY-3002 : Step(46): len = 142143, overlap = 1721.81
+PHY-3002 : Step(47): len = 142300, overlap = 1682.06
+PHY-3002 : Step(48): len = 140805, overlap = 1664.12
+PHY-3002 : Step(49): len = 141480, overlap = 1665.72
+PHY-3002 : Step(50): len = 139566, overlap = 1659.84
+PHY-3002 : Step(51): len = 139322, overlap = 1672.56
+PHY-3002 : Step(52): len = 137820, overlap = 1669.72
+PHY-3001 : :::4::: Try harder cell spreading with beta_ = 1.11463e-06
+PHY-3002 : Step(53): len = 151357, overlap = 1531.03
+PHY-3002 : Step(54): len = 164790, overlap = 1477.59
+PHY-3002 : Step(55): len = 165862, overlap = 1393.12
+PHY-3002 : Step(56): len = 167418, overlap = 1387.56
+PHY-3002 : Step(57): len = 164824, overlap = 1372.56
+PHY-3002 : Step(58): len = 165155, overlap = 1351.5
+PHY-3002 : Step(59): len = 161305, overlap = 1369.03
+PHY-3002 : Step(60): len = 161164, overlap = 1354.12
+PHY-3002 : Step(61): len = 159155, overlap = 1347.47
+PHY-3002 : Step(62): len = 159381, overlap = 1375.59
+PHY-3002 : Step(63): len = 157876, overlap = 1387.03
+PHY-3001 : :::5::: Try harder cell spreading with beta_ = 2.22926e-06
+PHY-3002 : Step(64): len = 168768, overlap = 1350.12
+PHY-3002 : Step(65): len = 176770, overlap = 1331.94
+PHY-3002 : Step(66): len = 178452, overlap = 1254.91
+PHY-3002 : Step(67): len = 182649, overlap = 1210.47
+PHY-3002 : Step(68): len = 183218, overlap = 1155.19
+PHY-3002 : Step(69): len = 183414, overlap = 1152.47
+PHY-3002 : Step(70): len = 180556, overlap = 1120.84
+PHY-3002 : Step(71): len = 180917, overlap = 1119.25
+PHY-3002 : Step(72): len = 181712, overlap = 1109.66
+PHY-3002 : Step(73): len = 181980, overlap = 1135.03
+PHY-3002 : Step(74): len = 179897, overlap = 1132.56
+PHY-3001 : :::6::: Try harder cell spreading with beta_ = 4.45852e-06
+PHY-3002 : Step(75): len = 190849, overlap = 1088.19
+PHY-3002 : Step(76): len = 199050, overlap = 1087.12
+PHY-3002 : Step(77): len = 196889, overlap = 1088.22
+PHY-3002 : Step(78): len = 198014, overlap = 1086.5
+PHY-3002 : Step(79): len = 198276, overlap = 1084.78
+PHY-3002 : Step(80): len = 199838, overlap = 1085.34
+PHY-3002 : Step(81): len = 197553, overlap = 1065.31
+PHY-3002 : Step(82): len = 197227, overlap = 1059.62
+PHY-3002 : Step(83): len = 195060, overlap = 1066.97
+PHY-3002 : Step(84): len = 195517, overlap = 1068.66
+PHY-3002 : Step(85): len = 193242, overlap = 1081.22
+PHY-3001 : :::7::: Try harder cell spreading with beta_ = 8.91704e-06
+PHY-3002 : Step(86): len = 202396, overlap = 1078.66
+PHY-3002 : Step(87): len = 209708, overlap = 1022.91
+PHY-3002 : Step(88): len = 209042, overlap = 921.5
+PHY-3002 : Step(89): len = 210353, overlap = 886.781
+PHY-3002 : Step(90): len = 210255, overlap = 885.156
+PHY-3002 : Step(91): len = 211594, overlap = 893.719
+PHY-3002 : Step(92): len = 208476, overlap = 896.25
+PHY-3002 : Step(93): len = 208904, overlap = 875.062
+PHY-3002 : Step(94): len = 207713, overlap = 865.312
+PHY-3002 : Step(95): len = 207963, overlap = 943.094
+PHY-3002 : Step(96): len = 205525, overlap = 1004.03
+PHY-3001 : :::8::: Try harder cell spreading with beta_ = 1.78341e-05
+PHY-3002 : Step(97): len = 209878, overlap = 975.312
+PHY-3002 : Step(98): len = 214134, overlap = 929.031
+PHY-3002 : Step(99): len = 214101, overlap = 898.312
+PHY-3002 : Step(100): len = 214829, overlap = 880.469
+PHY-3002 : Step(101): len = 215241, overlap = 845
+PHY-3002 : Step(102): len = 216727, overlap = 872.156
+PHY-3002 : Step(103): len = 216139, overlap = 854.656
+PHY-3001 : :::9::: Try harder cell spreading with beta_ = 3.54201e-05
+PHY-3002 : Step(104): len = 219765, overlap = 809.875
+PHY-3002 : Step(105): len = 224398, overlap = 832.688
+PHY-3002 : Step(106): len = 227040, overlap = 788.875
+PHY-3002 : Step(107): len = 230485, overlap = 790.906
+PHY-3002 : Step(108): len = 232501, overlap = 748.812
+PHY-3002 : Step(109): len = 233046, overlap = 746.281
+PHY-3002 : Step(110): len = 233276, overlap = 754.875
+PHY-3001 : :::10::: Try harder cell spreading with beta_ = 7.08403e-05
+PHY-3002 : Step(111): len = 234963, overlap = 771.344
+PHY-3002 : Step(112): len = 238723, overlap = 769.406
+PHY-3002 : Step(113): len = 240324, overlap = 761.312
+PHY-3002 : Step(114): len = 242666, overlap = 745.812
+PHY-3002 : Step(115): len = 243202, overlap = 733.094
+PHY-3002 : Step(116): len = 243605, overlap = 745.188
+PHY-3002 : Step(117): len = 242913, overlap = 749.688
+PHY-3002 : Step(118): len = 242380, overlap = 748.031
+PHY-3002 : Step(119): len = 241551, overlap = 744.188
+PHY-3001 : :::11::: Try harder cell spreading with beta_ = 0.000140817
+PHY-3002 : Step(120): len = 243408, overlap = 742.031
+PHY-3002 : Step(121): len = 246432, overlap = 728.188
+PHY-3002 : Step(122): len = 247495, overlap = 717.875
+PHY-3002 : Step(123): len = 248352, overlap = 700.188
+PHY-3002 : Step(124): len = 248946, overlap = 663.562
+PHY-3002 : Step(125): len = 249864, overlap = 633.219
+PHY-3002 : Step(126): len = 249778, overlap = 633.25
+PHY-3001 : :::12::: Try harder cell spreading with beta_ = 0.000232742
+PHY-3002 : Step(127): len = 250422, overlap = 629.844
+PHY-3002 : Step(128): len = 251975, overlap = 630.906
+PHY-3001 : Legalization ...
+PHY-3001 : End legalization;  0.020051s wall, 0.031250s user + 0.046875s system = 0.078125s CPU (389.6%)
+
+PHY-3001 : Run with size of 4
+PHY-3001 : Cell area utilization is 84%
+PHY-3001 : Analyzing congestion ...
+RUN-1001 : Generating global routing grids ...
+RUN-1001 : Building simple global routing graph ...
+PHY-1001 : Generate routing nets ...
+PHY-1001 : Reuse net number 0/25392.
+PHY-1001 : Global iterations in 20 thread ...
+PHY-1002 : len = 435688, over cnt = 1212(3%), over = 12724, worst = 223
+PHY-1001 : End global iterations;  0.364172s wall, 0.390625s user + 0.156250s system = 0.546875s CPU (150.2%)
+
+PHY-1001 : Congestion index: top1 = 152.11, top5 = 93.98, top10 = 69.01, top15 = 55.98.
+PHY-3001 : End congestion estimation;  0.552495s wall, 0.531250s user + 0.203125s system = 0.734375s CPU (132.9%)
+
+PHY-3001 : Update density targets...
+PHY-3001 : Update congestion history...
+PHY-3001 : :::0::: Try harder cell spreading with beta_ = 2.18539e-05
+PHY-3002 : Step(129): len = 296911, overlap = 577.375
+PHY-3002 : Step(130): len = 301486, overlap = 593
+PHY-3002 : Step(131): len = 296690, overlap = 593.219
+PHY-3002 : Step(132): len = 287805, overlap = 600.938
+PHY-3002 : Step(133): len = 288969, overlap = 593.031
+PHY-3002 : Step(134): len = 286735, overlap = 562.188
+PHY-3002 : Step(135): len = 281655, overlap = 561.25
+PHY-3002 : Step(136): len = 280360, overlap = 557.875
+PHY-3002 : Step(137): len = 282015, overlap = 529.938
+PHY-3002 : Step(138): len = 276598, overlap = 526.469
+PHY-3002 : Step(139): len = 273004, overlap = 512.312
+PHY-3002 : Step(140): len = 273301, overlap = 496.656
+PHY-3002 : Step(141): len = 273566, overlap = 509.562
+PHY-3001 : :::1::: Try harder cell spreading with beta_ = 4.37078e-05
+PHY-3002 : Step(142): len = 272404, overlap = 518.438
+PHY-3002 : Step(143): len = 274663, overlap = 524.188
+PHY-3002 : Step(144): len = 281357, overlap = 545.375
+PHY-3002 : Step(145): len = 283437, overlap = 544.812
+PHY-3002 : Step(146): len = 280470, overlap = 563.938
+PHY-3002 : Step(147): len = 281213, overlap = 557.438
+PHY-3002 : Step(148): len = 282428, overlap = 551.844
+PHY-3001 : :::2::: Try harder cell spreading with beta_ = 8.74157e-05
+PHY-3002 : Step(149): len = 281497, overlap = 557.875
+PHY-3002 : Step(150): len = 282897, overlap = 551.438
+PHY-3002 : Step(151): len = 287622, overlap = 535.938
+PHY-3001 : :::3::: Try harder cell spreading with beta_ = 0.000141439
+PHY-3002 : Step(152): len = 287295, overlap = 531.094
+PHY-3002 : Step(153): len = 287795, overlap = 535.312
+PHY-3002 : Step(154): len = 295438, overlap = 531.094
+PHY-3002 : Step(155): len = 301230, overlap = 528.406
+PHY-3002 : Step(156): len = 302119, overlap = 520.219
+PHY-3002 : Step(157): len = 301959, overlap = 506.688
+PHY-3002 : Step(158): len = 301994, overlap = 505.406
+PHY-3001 : :::4::: Try harder cell spreading with beta_ = 0.000239418
+PHY-3002 : Step(159): len = 302514, overlap = 507.625
+PHY-3002 : Step(160): len = 302859, overlap = 513.688
+PHY-3002 : Step(161): len = 304912, overlap = 520.625
+PHY-3001 : :::5::: Try harder cell spreading with beta_ = 0.000387379
+PHY-3002 : Step(162): len = 306757, overlap = 514.969
+PHY-3002 : Step(163): len = 310595, overlap = 521.469
+PHY-3002 : Step(164): len = 316806, overlap = 529.688
+PHY-3002 : Step(165): len = 326929, overlap = 528.531
+PHY-3002 : Step(166): len = 328150, overlap = 533.031
+PHY-3002 : Step(167): len = 327735, overlap = 534.688
+PHY-3002 : Step(168): len = 326584, overlap = 531.688
+PHY-3001 : :::6::: Try harder cell spreading with beta_ = 0.000626779
+PHY-3002 : Step(169): len = 327414, overlap = 525.25
+PHY-3002 : Step(170): len = 328426, overlap = 524.562
+PHY-3002 : Step(171): len = 329377, overlap = 529.188
+PHY-3001 : :::7::: Try harder cell spreading with beta_ = 0.00101413
+PHY-3002 : Step(172): len = 330168, overlap = 532.906
+PHY-3002 : Step(173): len = 337593, overlap = 531.406
+PHY-3002 : Step(174): len = 342758, overlap = 537.844
+PHY-3002 : Step(175): len = 344919, overlap = 547.25
+PHY-3002 : Step(176): len = 346234, overlap = 543.969
+PHY-3002 : Step(177): len = 347126, overlap = 543.031
+PHY-3001 : :::8::: Try harder cell spreading with beta_ = 0.00164086
+PHY-3002 : Step(178): len = 347626, overlap = 542.5
+PHY-3002 : Step(179): len = 349739, overlap = 545.844
+PHY-3001 : Run with size of 2
+PHY-3001 : Cell area utilization is 84%
+PHY-3001 : Analyzing congestion ...
+RUN-1001 : Generating global routing grids ...
+PHY-1001 : Generate routing nets ...
+PHY-1001 : Reuse net number 89/25392.
+PHY-1001 : Global iterations in 20 thread ...
+PHY-1002 : len = 509608, over cnt = 1814(5%), over = 15796, worst = 237
+PHY-1001 : End global iterations;  0.430886s wall, 0.359375s user + 0.250000s system = 0.609375s CPU (141.4%)
+
+PHY-1001 : Congestion index: top1 = 139.44, top5 = 90.99, top10 = 72.06, top15 = 61.43.
+PHY-3001 : End congestion estimation;  0.635968s wall, 0.562500s user + 0.250000s system = 0.812500s CPU (127.8%)
+
+PHY-3001 : Update density targets...
+PHY-3001 : Update congestion history...
+PHY-3001 : :::0::: Try harder cell spreading with beta_ = 2.05319e-05
+PHY-3002 : Step(180): len = 339867, overlap = 1039.31
+PHY-3002 : Step(181): len = 349714, overlap = 951
+PHY-3002 : Step(182): len = 340973, overlap = 824.406
+PHY-3002 : Step(183): len = 327083, overlap = 755.281
+PHY-3002 : Step(184): len = 321217, overlap = 669.875
+PHY-3002 : Step(185): len = 315469, overlap = 630.469
+PHY-3002 : Step(186): len = 309646, overlap = 626.625
+PHY-3002 : Step(187): len = 306077, overlap = 621.094
+PHY-3002 : Step(188): len = 303827, overlap = 618.406
+PHY-3002 : Step(189): len = 297341, overlap = 584.219
+PHY-3002 : Step(190): len = 291386, overlap = 572.625
+PHY-3002 : Step(191): len = 289166, overlap = 581.781
+PHY-3002 : Step(192): len = 283881, overlap = 620.375
+PHY-3002 : Step(193): len = 279691, overlap = 654.094
+PHY-3002 : Step(194): len = 278021, overlap = 667.875
+PHY-3002 : Step(195): len = 276229, overlap = 658.156
+PHY-3001 : :::1::: Try harder cell spreading with beta_ = 4.10638e-05
+PHY-3002 : Step(196): len = 277102, overlap = 636.375
+PHY-3002 : Step(197): len = 279022, overlap = 633.844
+PHY-3002 : Step(198): len = 282221, overlap = 615.031
+PHY-3002 : Step(199): len = 283901, overlap = 589.625
+PHY-3002 : Step(200): len = 284935, overlap = 589.281
+PHY-3001 : :::2::: Try harder cell spreading with beta_ = 8.21275e-05
+PHY-3002 : Step(201): len = 285504, overlap = 598.344
+PHY-3002 : Step(202): len = 285925, overlap = 588.062
+PHY-3002 : Step(203): len = 287215, overlap = 581.406
+PHY-3001 : :::3::: Try harder cell spreading with beta_ = 0.000132882
+PHY-3002 : Step(204): len = 287491, overlap = 564.656
+PHY-3002 : Step(205): len = 288023, overlap = 558.75
+PHY-3002 : Step(206): len = 295547, overlap = 536.5
+PHY-3002 : Step(207): len = 304483, overlap = 496.406
+PHY-3002 : Step(208): len = 304716, overlap = 475.094
+PHY-3002 : Step(209): len = 303776, overlap = 469.031
+PHY-3002 : Step(210): len = 302020, overlap = 449.594
+OPT-1001 : Start physical optimization ...
+OPT-1001 : Total overflow 1173.59 peak overflow 9.34
+OPT-1001 : Start high-fanout net optimization ...
+OPT-1001 : Update timing in global mode
+PHY-1001 : Start incremental global routing, caller is place ...
+RUN-1001 : Generating global routing grids ...
+PHY-1001 : Generate routing nets ...
+PHY-1001 : Reuse net number 195/25392.
+PHY-1001 : Global iterations in 20 thread ...
+PHY-1002 : len = 513144, over cnt = 2397(6%), over = 13331, worst = 66
+PHY-1001 : End global iterations;  0.838772s wall, 0.687500s user + 0.359375s system = 1.046875s CPU (124.8%)
+
+PHY-1001 : Congestion index: top1 = 69.78, top5 = 57.24, top10 = 50.99, top15 = 46.97.
+PHY-1001 : End incremental global routing;  1.004669s wall, 0.843750s user + 0.375000s system = 1.218750s CPU (121.3%)
+
+RUN-1002 : start command "start_timer -report"
+TMR-5001 WARNING: No sdc constraints found while initiating timer.
+TMR-2505 : Start building timing graph for model TOP.
+TMR-2506 : Build timing graph completely. Port num: 18, tpin num: 74859, tnet num: 14126, tinst num: 12434, tnode num: 83359, tedge num: 122900.
+TMR-2508 : Levelizing timing graph completed, there are 123 levels in total.
+TMR-2501 : Timing graph initialized successfully.
+OPT-1001 : End timing update;  0.674618s wall, 0.609375s user + 0.062500s system = 0.671875s CPU (99.6%)
+
+OPT-1001 : 0 high-fanout net processed.
+OPT-1001 : End high-fanout net optimization;  1.897717s wall, 1.671875s user + 0.437500s system = 2.109375s CPU (111.2%)
+
+OPT-1001 : Current memory(MB): used = 875, reserve = 864, peak = 875.
+OPT-1001 : End physical optimization;  1.985284s wall, 1.750000s user + 0.437500s system = 2.187500s CPU (110.2%)
+
+PHY-3001 : Start packing ...
+SYN-4007 : Packing 0 MUX to BLE ...
+SYN-4008 : Packed 0 MUX and 0 SEQ to BLE.
+SYN-4007 : Packing 6922 LUT to BLE ...
+SYN-4008 : Packed 6922 LUT and 359 SEQ to BLE.
+SYN-4003 : Packing 650 remaining SEQ's ...
+SYN-4005 : Packed 337 SEQ with LUT/SLICE
+SYN-4006 : 6222 single LUT's are left
+SYN-4006 : 313 single SEQ's are left
+SYN-4011 : Packing model "TOP" (AL_USER_NORMAL) with 7235/11768 primitive instances ...
+PHY-3001 : End packing;  0.401592s wall, 0.359375s user + 0.015625s system = 0.375000s CPU (93.4%)
+
+PHY-1001 : Populate physical database on model TOP.
+RUN-1001 : There are total 8264 instances
+RUN-1001 : 4090 mslices, 4090 lslices, 55 pads, 11 brams, 6 dsps
+RUN-1001 : There are total 25057 nets
+RUN-1001 : 15183 nets have 2 pins
+RUN-1001 : 8922 nets have [3 - 5] pins
+RUN-1001 : 564 nets have [6 - 10] pins
+RUN-1001 : 162 nets have [11 - 20] pins
+RUN-1001 : 168 nets have [21 - 99] pins
+RUN-1001 : 58 nets have 100+ pins
+PHY-3001 : design contains 8262 instances, 8180 slices, 1233 macros(4421 instances: 3054 mslices 1367 lslices)
+PHY-3001 : Huge net VGA_xians5_inst/current_read_ptr_d1[3] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/current_read_ptr_d1[2] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/current_read_ptr_d1[1] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/current_read_ptr_d1[0] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/prev_read_ptr_d1[3] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/prev_read_ptr_d1[2] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/prev_read_ptr_d1[1] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/prev_read_ptr_d1[0] with 1025 pins
+PHY-3001 : Huge net VGA_xians5_inst/sample_counter[3] with 1027 pins
+PHY-3001 : Huge net VGA_xians5_inst/sample_counter[2] with 1027 pins
+PHY-3001 : Huge net VGA_xians5_inst/sample_counter[1] with 1027 pins
+PHY-3001 : Huge net VGA_xians5_inst/sample_counter[0] with 1027 pins
+PHY-3001 : Cell area utilization is 87%
+PHY-3001 : After packing: Len = 309950, Over = 495.5
+PHY-3001 : Run with size of 2
+PHY-3001 : Cell area utilization is 87%
+PHY-3001 : Analyzing congestion ...
+RUN-1001 : Generating global routing grids ...
+PHY-1001 : Generate routing nets ...
+PHY-1001 : Reuse net number 12109/25057.
+PHY-1001 : Global iterations in 20 thread ...
+PHY-1002 : len = 531448, over cnt = 2342(6%), over = 10948, worst = 66
+PHY-1002 : len = 628432, over cnt = 2021(5%), over = 6089, worst = 42
+PHY-1002 : len = 737376, over cnt = 1008(2%), over = 1824, worst = 36
+PHY-1002 : len = 771912, over cnt = 356(1%), over = 445, worst = 5
+PHY-1002 : len = 797592, over cnt = 11(0%), over = 12, worst = 2
+PHY-1001 : End global iterations;  1.460380s wall, 1.656250s user + 0.531250s system = 2.187500s CPU (149.8%)
+
+PHY-1001 : Congestion index: top1 = 61.81, top5 = 52.68, top10 = 48.29, top15 = 45.62.
+PHY-3001 : End congestion estimation;  1.671494s wall, 1.859375s user + 0.531250s system = 2.390625s CPU (143.0%)
+
+PHY-3001 : Update density targets...
+PHY-3001 : Update congestion history...
+PHY-3001 : :::0::: Try harder cell spreading with beta_ = 1.05258e-05
+PHY-3002 : Step(211): len = 295944, overlap = 528.25
+PHY-3002 : Step(212): len = 296340, overlap = 535
+PHY-3002 : Step(213): len = 292280, overlap = 550.25
+PHY-3002 : Step(214): len = 285042, overlap = 564.75
+PHY-3002 : Step(215): len = 284115, overlap = 571
+PHY-3002 : Step(216): len = 283712, overlap = 573.75
+PHY-3001 : :::1::: Try harder cell spreading with beta_ = 2.10516e-05
+PHY-3002 : Step(217): len = 292374, overlap = 531
+PHY-3002 : Step(218): len = 294316, overlap = 524.25
+PHY-3002 : Step(219): len = 297956, overlap = 506
+PHY-3001 : :::2::: Try harder cell spreading with beta_ = 4.21032e-05
+PHY-3002 : Step(220): len = 308180, overlap = 476
+PHY-3002 : Step(221): len = 310002, overlap = 476.25
+PHY-3002 : Step(222): len = 314831, overlap = 453.25
+PHY-3002 : Step(223): len = 315485, overlap = 449.75
+PHY-3002 : Step(224): len = 312160, overlap = 459.5
+PHY-3002 : Step(225): len = 311801, overlap = 460
+PHY-3002 : Step(226): len = 311026, overlap = 457.5
+PHY-3001 : Legalization ...
+PHY-3001 : End legalization;  0.568626s wall, 0.640625s user + 0.640625s system = 1.281250s CPU (225.3%)
+
+PHY-3001 : Trial Legalized: Len = 494238
+PHY-3001 : Run with size of 2
+PHY-3001 : Cell area utilization is 85%
+PHY-3001 : Analyzing congestion ...
+RUN-1001 : Generating global routing grids ...
+PHY-1001 : Generate routing nets ...
+PHY-1001 : Reuse net number 501/25057.
+PHY-1001 : Global iterations in 20 thread ...
+PHY-1002 : len = 757064, over cnt = 3103(8%), over = 4844, worst = 6
+PHY-1002 : len = 774904, over cnt = 1776(5%), over = 2524, worst = 6
+PHY-1002 : len = 795736, over cnt = 633(1%), over = 848, worst = 6
+PHY-1002 : len = 803568, over cnt = 230(0%), over = 298, worst = 6
+PHY-1002 : len = 807984, over cnt = 0(0%), over = 0, worst = 0
+PHY-1001 : End global iterations;  3.397504s wall, 3.437500s user + 0.625000s system = 4.062500s CPU (119.6%)
+
+PHY-1001 : Congestion index: top1 = 48.86, top5 = 44.83, top10 = 42.51, top15 = 40.99.
+PHY-3001 : End congestion estimation;  3.681432s wall, 3.687500s user + 0.640625s system = 4.328125s CPU (117.6%)
+
+PHY-3001 : Update density targets...
+PHY-3001 : Update congestion history...
+PHY-3001 : :::0::: Try harder cell spreading with beta_ = 8.50063e-05
+PHY-3002 : Step(227): len = 412388, overlap = 164.75
+PHY-3002 : Step(228): len = 404120, overlap = 185.25
+PHY-3002 : Step(229): len = 389064, overlap = 183.5
+PHY-3002 : Step(230): len = 383022, overlap = 190.75
+PHY-3002 : Step(231): len = 376167, overlap = 190
+PHY-3002 : Step(232): len = 372863, overlap = 190.75
+PHY-3002 : Step(233): len = 369805, overlap = 198.5
+PHY-3002 : Step(234): len = 368471, overlap = 195
+PHY-3002 : Step(235): len = 363931, overlap = 197.5
+PHY-3002 : Step(236): len = 363308, overlap = 196
+PHY-3002 : Step(237): len = 362721, overlap = 200.75
+PHY-3001 : :::1::: Try harder cell spreading with beta_ = 0.000166121
+PHY-3002 : Step(238): len = 370146, overlap = 190.5
+PHY-3002 : Step(239): len = 372451, overlap = 187
+PHY-3002 : Step(240): len = 377782, overlap = 183
+PHY-3002 : Step(241): len = 380351, overlap = 182.5
+PHY-3002 : Step(242): len = 382304, overlap = 179.75
+PHY-3001 : :::2::: Try harder cell spreading with beta_ = 0.000318884
+PHY-3002 : Step(243): len = 386276, overlap = 173.25
+PHY-3002 : Step(244): len = 388737, overlap = 168.75
+PHY-3002 : Step(245): len = 398589, overlap = 168.25
+PHY-3002 : Step(246): len = 405518, overlap = 169
+PHY-3002 : Step(247): len = 407419, overlap = 164
+PHY-3002 : Step(248): len = 407264, overlap = 162.25
+PHY-3001 : Legalization ...
+PHY-3001 : End legalization;  0.011054s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (141.4%)
+
+PHY-3001 : Legalized: Len = 438311, Over = 0
+PHY-3001 : Spreading special nets. 40 overflows in 2952 tiles.
+PHY-3001 : End spreading;  0.029689s wall, 0.031250s user + 0.000000s system = 0.031250s CPU (105.3%)
+
+PHY-3001 : 57 instances has been re-located, deltaX = 26, deltaY = 44, maxDist = 4.
+PHY-3001 : Final: Len = 439979, Over = 0
+OPT-1001 : Start physical optimization ...
+OPT-1001 : Total overflow 0.00 peak overflow 0.00
+OPT-1001 : Start high-fanout net optimization ...
+OPT-1001 : Update timing in global mode
+PHY-1001 : Start incremental global routing, caller is place ...
+RUN-1001 : Generating global routing grids ...
+PHY-1001 : Generate routing nets ...
+PHY-1001 : Reuse net number 2224/25057.
+PHY-1001 : Global iterations in 20 thread ...
+PHY-1002 : len = 711776, over cnt = 2892(8%), over = 4451, worst = 7
+PHY-1002 : len = 727600, over cnt = 1581(4%), over = 2235, worst = 5
+PHY-1002 : len = 742128, over cnt = 784(2%), over = 1074, worst = 5
+PHY-1002 : len = 752584, over cnt = 234(0%), over = 323, worst = 4
+PHY-1002 : len = 758008, over cnt = 2(0%), over = 2, worst = 1
+PHY-1001 : End global iterations;  3.010861s wall, 2.984375s user + 0.718750s system = 3.703125s CPU (123.0%)
+
+PHY-1001 : Congestion index: top1 = 45.60, top5 = 42.29, top10 = 40.29, top15 = 38.86.
+PHY-1001 : End incremental global routing;  3.245151s wall, 3.218750s user + 0.718750s system = 3.937500s CPU (121.3%)
+
+RUN-1002 : start command "start_timer -report"
+TMR-5001 WARNING: No sdc constraints found while initiating timer.
+TMR-2505 : Start building timing graph for model TOP.
+TMR-2506 : Build timing graph completely. Port num: 18, tpin num: 73848, tnet num: 13791, tinst num: 8262, tnode num: 81421, tedge num: 122028.
+TMR-2508 : Levelizing timing graph completed, there are 121 levels in total.
+TMR-2501 : Timing graph initialized successfully.
+OPT-1001 : End timing update;  0.886450s wall, 0.875000s user + 0.000000s system = 0.875000s CPU (98.7%)
+
+OPT-1001 : 0 high-fanout net processed.
+OPT-1001 : End high-fanout net optimization;  4.372777s wall, 4.343750s user + 0.718750s system = 5.062500s CPU (115.8%)
+
+OPT-1001 : Current memory(MB): used = 926, reserve = 918, peak = 926.
+OPT-1001 : Update timing in Manhattan mode
+OPT-1001 : End timing update;  0.016888s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (92.5%)
+
+OPT-1001 : Start pin optimization...
+OPT-1001 : skip pin optimization...
+RUN-1001 : Generating global routing grids ...
+PHY-1001 : Generate routing nets ...
+PHY-1001 : Reuse net number 12254/25057.
+PHY-1001 : Global iterations in 20 thread ...
+PHY-1002 : len = 758008, over cnt = 2(0%), over = 2, worst = 1
+PHY-1002 : len = 758008, over cnt = 2(0%), over = 2, worst = 1
+PHY-1002 : len = 758016, over cnt = 1(0%), over = 1, worst = 1
+PHY-1002 : len = 758016, over cnt = 1(0%), over = 1, worst = 1
+PHY-1001 : End global iterations;  0.325653s wall, 0.312500s user + 0.000000s system = 0.312500s CPU (96.0%)
+
+PHY-1001 : Congestion index: top1 = 45.60, top5 = 42.29, top10 = 40.29, top15 = 38.86.
+OPT-1001 : Update timing in Manhattan mode
+OPT-1001 : End timing update;  0.019069s wall, 0.015625s user + 0.000000s system = 0.015625s CPU (81.9%)
+
+RUN-1001 : QoR Analysis:
+OPT-0007 :   WNS 2147483647 TNS 0 NUM_FEPS 0
+RUN-1001 :   No local congestion issue, and most congested 1% tile average routing util is 45.172414
+RUN-1001 :   Top critical paths
+OPT-1001 : End physical optimization;  5.036504s wall, 4.937500s user + 0.750000s system = 5.687500s CPU (112.9%)
+
+RUN-1003 : finish command "place" in  24.412588s wall, 35.546875s user + 22.406250s system = 57.953125s CPU (237.4%)
+
+RUN-1004 : used memory is 844 MB, reserved memory is 851 MB, peak memory is 935 MB
+RUN-1002 : start command "export_db test_place.db"
+RUN-1001 : Exported /
+RUN-1001 : Exported flow parameters
+RUN-1001 : Exported libs
+RUN-1001 : Exported entities
+RUN-1001 : Exported ports
+RUN-1001 : Exported pins
+RUN-1001 : Exported instances
+RUN-1001 : Exported nets
+RUN-1001 : Exported buses
+RUN-1001 : Exported models
+RUN-1001 : Exported congestions
+RUN-1001 : Exported violations
+RUN-1001 : Exported IO constraints
+RUN-1001 : Exported Inst constraints
+RUN-1001 : Exported ChipWatcher
+RUN-1003 : finish command "export_db test_place.db" in  2.687844s wall, 4.281250s user + 0.031250s system = 4.312500s CPU (160.4%)
+
+RUN-1004 : used memory is 835 MB, reserved memory is 825 MB, peak memory is 1017 MB
+RUN-1002 : start command "route"
+RUN-1001 : Open license file D:/Anlogic/TD5.6.2/license/Anlogic.lic
+RUN-1001 : Print Global Property
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :        Parameters        |  Settings  |  Default Values  |  Note  
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 :          message         |  standard  |     standard     |        
+RUN-1001 :   mixed_pack_place_flow  |     on     |        on        |        
+RUN-1001 :        qor_monitor       |    off     |       off        |        
+RUN-1001 :        syn_ip_flow       |    off     |       off        |        
+RUN-1001 :          thread          |    auto    |       auto       |        
+RUN-1001 : ---------------------------------------------------------------
+RUN-1001 : Print Route Property
+RUN-1001 : -------------------------------------------------------
+RUN-1001 :    Parameters    |  Settings  |  Default Values  |  Note  
+RUN-1001 : -------------------------------------------------------
+RUN-1001 :      effort      |   medium   |      medium      |        
+RUN-1001 :     fix_hold     |    off     |       off        |        
+RUN-1001 :    opt_timing    |   medium   |      medium      |        
+RUN-1001 :   phy_sim_model  |    off     |       off        |        
+RUN-1001 :     priority     |   timing   |      timing      |        
+RUN-1001 :     swap_pin     |     on     |        on        |        
+RUN-1001 : -------------------------------------------------------
+PHY-1001 : Route runs in 20 thread(s)
+RUN-1001 : There are total 8264 instances
+RUN-1001 : 4090 mslices, 4090 lslices, 55 pads, 11 brams, 6 dsps
+RUN-1001 : There are total 25057 nets
+RUN-1001 : 15183 nets have 2 pins
+RUN-1001 : 8922 nets have [3 - 5] pins
+RUN-1001 : 564 nets have [6 - 10] pins
+RUN-1001 : 162 nets have [11 - 20] pins
+RUN-1001 : 168 nets have [21 - 99] pins
+RUN-1001 : 58 nets have 100+ pins
+RUN-1002 : start command "start_timer -report"
+TMR-5001 WARNING: No sdc constraints found while initiating timer.
+TMR-2505 : Start building timing graph for model TOP.
+TMR-2506 : Build timing graph completely. Port num: 18, tpin num: 73848, tnet num: 13791, tinst num: 8262, tnode num: 81421, tedge num: 122028.
+TMR-2508 : Levelizing timing graph completed, there are 121 levels in total.
+TMR-2501 : Timing graph initialized successfully.
+PHY-1001 : 4090 mslices, 4090 lslices, 55 pads, 11 brams, 6 dsps
+TMR-2503 : Start to update net delay, extr mode = 3.
+TMR-2504 : Update delay of 13791 nets completely.
+TMR-2502 : Annotate delay completely, extr mode = 3.
+TMR-3002 : No user constraint, initiate default constraint.
+TMR-1501 : Assign derive clock DeriveClock to 2272 clock pins, and constraint 7573 relative nodes.
+TMR-3003 : Constraints initiated successfully.
+TMR-3501 : Forward propagation: start to calculate arrival time...
+TMR-3502 : Backward propagation: start to calculate required time...
+TMR-3503 : Timing propagation completes.
+PHY-1001 : Start global routing, caller is route ...
+RUN-1001 : Generating global routing grids ...
+PHY-1001 : Generate routing nets ...
+PHY-1001 : Global iterations in 20 thread ...
+PHY-1002 : len = 681520, over cnt = 3166(8%), over = 5338, worst = 7
+PHY-1002 : len = 702280, over cnt = 1789(5%), over = 2715, worst = 7
+PHY-1002 : len = 729160, over cnt = 364(1%), over = 505, worst = 5
+PHY-1002 : len = 736096, over cnt = 2(0%), over = 2, worst = 1
+PHY-1002 : len = 736112, over cnt = 0(0%), over = 0, worst = 0
+PHY-1001 : End global iterations;  3.291431s wall, 3.562500s user + 0.484375s system = 4.046875s CPU (123.0%)
+
+PHY-1001 : Congestion index: top1 = 45.37, top5 = 41.61, top10 = 39.55, top15 = 38.25.
+PHY-1001 : End global routing;  3.552901s wall, 3.812500s user + 0.484375s system = 4.296875s CPU (120.9%)
+
+PHY-1001 : Start detail routing ...
+PHY-1001 : Current memory(MB): used = 1027, reserve = 1024, peak = 1027.
+PHY-1001 : Detailed router is running in normal mode.
+PHY-1001 : Generate detailed routing grids ...
+PHY-1001 : Generate nets ...
+PHY-1001 : net Adc_Clk_A_dup_1 will be routed on clock mesh
+PHY-1001 : net Clk_180M will be routed on clock mesh
+PHY-1001 : clock net Dac_Clk_dup_1 will be merged with clock My_PLL0/clk0_buf
+PHY-1001 : clock net VGA_xians5_inst/clk will be merged with clock clk_gen_inst1/clk0_buf
+PHY-1001 : clock net u_Fre_ControlWord/Fre_n1_syn_3 will be merged with clock u_Fre_ControlWord/Fre_n1
+PHY-1001 : clock net u_Sel_WaveType/Key_Out1_n_syn_3 will be merged with clock u_Sel_WaveType/Key_Out1_n
+PHY-1001 : clock net u_Sel_WaveType/u_Key_Delay_Amp/Key_O_syn_4 will be merged with clock u_Sel_WaveType/u_Key_Delay_Amp/Key_O
+PHY-1001 : clock net u_Translation/Key_Out_syn_4 will be merged with clock u_Translation/Key_Out
+PHY-1001 : clock net config_inst_syn_10 will be merged with clock config_inst_syn_9
+PHY-1001 : Current memory(MB): used = 1299, reserve = 1299, peak = 1299.
+PHY-1001 : End build detailed router design. 2.791727s wall, 2.703125s user + 0.031250s system = 2.734375s CPU (97.9%)
+
+PHY-1001 : Detail Route ...
+PHY-1001 : ===== Detail Route Phase 1 =====
+PHY-1001 : Clock net routing.....
+PHY-1001 : Routed 0% nets.
+PHY-1022 : len = 126776, over cnt = 0(0%), over = 0, worst = 0, crit = 0
+PHY-1001 : End initial clock net routed; 1.981383s wall, 1.875000s user + 0.015625s system = 1.890625s CPU (95.4%)
+
+PHY-1001 : Current memory(MB): used = 1334, reserve = 1335, peak = 1334.
+PHY-1001 : End phase 1; 1.986916s wall, 1.890625s user + 0.015625s system = 1.906250s CPU (95.9%)
+
+PHY-1001 : ===== Detail Route Phase 2 =====
+PHY-1001 : Initial routing.....
+PHY-1001 : Routed 20% nets.
+PHY-1001 : Routed 24% nets.
+PHY-1001 : Routed 30% nets.
+PHY-1001 : Routed 39% nets.
+PHY-1001 : Routed 50% nets.
+PHY-1022 : len = 3.18536e+06, over cnt = 1653(0%), over = 1663, worst = 2, crit = 0
+PHY-1001 : Current memory(MB): used = 1345, reserve = 1346, peak = 1345.
+PHY-1001 : End initial routed; 14.298260s wall, 16.125000s user + 7.437500s system = 23.562500s CPU (164.8%)
+
+PHY-1001 : Current memory(MB): used = 1345, reserve = 1346, peak = 1345.
+PHY-1001 : End phase 2; 14.298560s wall, 16.125000s user + 7.437500s system = 23.562500s CPU (164.8%)
+
+PHY-1001 : ===== Detail Route Phase 3 =====
+PHY-1001 : Ripup-reroute.....
+PHY-1001 : ===== DR Iter 1 =====
+PHY-1022 : len = 3.10458e+06, over cnt = 656(0%), over = 656, worst = 1, crit = 0
+PHY-1001 : End DR Iter 1; 3.745710s wall, 4.437500s user + 0.171875s system = 4.609375s CPU (123.1%)
+
+PHY-1001 : ===== DR Iter 2 =====
+PHY-1022 : len = 3.08933e+06, over cnt = 130(0%), over = 130, worst = 1, crit = 0
+PHY-1001 : End DR Iter 2; 1.199372s wall, 1.328125s user + 0.109375s system = 1.437500s CPU (119.9%)
+
+PHY-1001 : ===== DR Iter 3 =====
+PHY-1022 : len = 3.08853e+06, over cnt = 25(0%), over = 25, worst = 1, crit = 0
+PHY-1001 : End DR Iter 3; 0.309977s wall, 0.328125s user + 0.031250s system = 0.359375s CPU (115.9%)
+
+PHY-1001 : ===== DR Iter 4 =====
+PHY-1022 : len = 3.08824e+06, over cnt = 2(0%), over = 2, worst = 1, crit = 0
+PHY-1001 : End DR Iter 4; 0.178193s wall, 0.156250s user + 0.031250s system = 0.187500s CPU (105.2%)
+
+PHY-1001 : ===== DR Iter 5 =====
+PHY-1022 : len = 3.08838e+06, over cnt = 0(0%), over = 0, worst = 0, crit = 0
+PHY-1001 : End DR Iter 5; 0.098002s wall, 0.078125s user + 0.031250s system = 0.109375s CPU (111.6%)
+
+PHY-1001 : Commit to database.....
+PHY-1001 : 290 feed throughs used by 109 nets
+PHY-1001 : End commit to database; 1.550711s wall, 1.515625s user + 0.015625s system = 1.531250s CPU (98.7%)
+
+PHY-1001 : Current memory(MB): used = 1448, reserve = 1453, peak = 1448.
+PHY-1001 : End phase 3; 7.269329s wall, 8.000000s user + 0.390625s system = 8.390625s CPU (115.4%)
+
+PHY-1003 : Routed, final wirelength = 3.08838e+06
+PHY-1001 : Current memory(MB): used = 1453, reserve = 1458, peak = 1453.
+PHY-1001 : End export database. 0.084388s wall, 0.078125s user + 0.000000s system = 0.078125s CPU (92.6%)
+
+PHY-1001 : End detail routing;  26.689871s wall, 29.062500s user + 7.875000s system = 36.937500s CPU (138.4%)
+
+RUN-1003 : finish command "route" in  31.620396s wall, 34.140625s user + 8.468750s system = 42.609375s CPU (134.8%)
+
+RUN-1004 : used memory is 1286 MB, reserved memory is 1297 MB, peak memory is 1453 MB
+RUN-1002 : start command "report_area -io_info -file test_phy.area"
+RUN-1001 : standard
+***Report Model: TOP Device: EG4S20BG256***
+
+IO Statistics
+#IO                        55
+  #input                   24
+  #output                  31
+  #inout                    0
+
+Utilization Statistics
+#lut                    15896   out of  19600   81.10%
+#reg                     1009   out of  19600    5.15%
+#le                     16208
+  #lut only             15199   out of  16208   93.77%
+  #reg only               312   out of  16208    1.92%
+  #lut&reg                697   out of  16208    4.30%
+#dsp                        6   out of     29   20.69%
+#bram                      11   out of     64   17.19%
+  #bram9k                  11
+  #fifo9k                   0
+#bram32k                    0   out of     16    0.00%
+#pad                       55   out of    188   29.26%
+  #ireg                    15
+  #oreg                     0
+  #treg                     0
+#pll                        2   out of      4   50.00%
+#gclk                       7   out of     16   43.75%
+
+Clock Resource Statistics
+Index     ClockNet                                Type               DriverType         Driver                                                Fanout
+#1        clk_gen_inst1/clk0_buf                  GCLK               pll                clk_gen_inst1/pll_inst.clkc0                          1253
+#2        Clk_180M                                GCLK               pll                My_PLL0/pll_inst.clkc1                                203
+#3        Adc_Clk_A_dup_1                         GCLK               io                 sys_clk_syn_1.di                                      83
+#4        config_inst_syn_9                       GCLK               config             config_inst.jtck                                      71
+#5        u_Fre_ControlWord/Fre_n1                GCLK               mslice             u_Fre_ControlWord/Fre_n1_syn_7.f1                     30
+#6        u_Translation/Key_Out                   GCLK               lslice             u_Translation/u_Key_Delay/Key_O_reg_syn_14.q0         5
+#7        u_Sel_WaveType/u_Key_Delay_Amp/Key_O    GCLK               mslice             u_Sel_WaveType/u_Key_Delay_Amp/Key_O_reg_syn_14.q0    4
+#8        u_Sel_WaveType/Key_Out1_n               GCLK               lslice             u_Sel_WaveType/Key_Out1_n_syn_7.f0                    1
+#9        My_PLL0/clk0_buf                        GCLK               pll                My_PLL0/pll_inst.clkc0                                0
+
+
+Detailed IO Report
+
+      Name        Direction    Location    IOStandard    DriveStrength    PullType    PackReg  
+   Adc_In[13]       INPUT        R16        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[12]       INPUT        R15        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[11]       INPUT        P16        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[10]       INPUT        P15        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[9]        INPUT        N16        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[8]        INPUT        N14        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[7]        INPUT        M15        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[6]        INPUT        L16        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[5]        INPUT        K16        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[4]        INPUT        M16        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[3]        INPUT        H15        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[2]        INPUT        H16        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[1]        INPUT        K15        LVCMOS25          N/A          PULLUP      IREG    
+   Adc_In[0]        INPUT        J16        LVCMOS25          N/A          PULLUP      IREG    
+    Key_Amp         INPUT         B1        LVCMOS25          N/A          PULLUP      NONE    
+    Key_Fre         INPUT         A2        LVCMOS25          N/A          PULLUP      NONE    
+   Key_Trans        INPUT         C1        LVCMOS25          N/A          PULLUP      NONE    
+    Key_Wave        INPUT         B2        LVCMOS25          N/A          PULLUP      NONE    
+     Otr_A          INPUT        R14        LVCMOS25          N/A          PULLUP      NONE    
+     Otr_B          INPUT        G16        LVCMOS25          N/A          PULLUP      NONE    
+    Switch2         INPUT         C7        LVCMOS25          N/A          PULLUP      NONE    
+    Uart_Key        INPUT         P4        LVCMOS25          N/A          PULLUP      IREG    
+    sys_clk         INPUT         R7        LVCMOS25          N/A          PULLUP      NONE    
+   sys_rst_n        INPUT         C8        LVCMOS25          N/A          PULLUP      NONE    
+   Adc_Clk_A       OUTPUT        T15        LVCMOS25           8            NONE       NONE    
+   Adc_Clk_B       OUTPUT        G14        LVCMOS25           8            NONE       NONE    
+    Dac_Clk        OUTPUT        G11        LVCMOS25           8            NONE       NONE    
+  Dac_Data[13]     OUTPUT        G12        LVCMOS25           8            NONE       NONE    
+  Dac_Data[12]     OUTPUT        F13        LVCMOS25           8            NONE       NONE    
+  Dac_Data[11]     OUTPUT        H13        LVCMOS25           8            NONE       NONE    
+  Dac_Data[10]     OUTPUT        H14        LVCMOS25           8            NONE       NONE    
+  Dac_Data[9]      OUTPUT        J14        LVCMOS25           8            NONE       NONE    
+  Dac_Data[8]      OUTPUT        J13        LVCMOS25           8            NONE       NONE    
+  Dac_Data[7]      OUTPUT        K12        LVCMOS25           8            NONE       NONE    
+  Dac_Data[6]      OUTPUT        L14        LVCMOS25           8            NONE       NONE    
+  Dac_Data[5]      OUTPUT        M14        LVCMOS25           8            NONE       NONE    
+  Dac_Data[4]      OUTPUT        P11        LVCMOS25           8            NONE       NONE    
+  Dac_Data[3]      OUTPUT        L10        LVCMOS25           8            NONE       NONE    
+  Dac_Data[2]      OUTPUT        M10        LVCMOS25           8            NONE       NONE    
+  Dac_Data[1]      OUTPUT        D16        LVCMOS25           8            NONE       NONE    
+  Dac_Data[0]      OUTPUT        E15        LVCMOS25           8            NONE       NONE    
+     hsync         OUTPUT         E7        LVCMOS25           8            NONE       NONE    
+  vga_rgb[11]      OUTPUT        E13        LVCMOS25           8            NONE       NONE    
+  vga_rgb[10]      OUTPUT         L8        LVCMOS25           8            NONE       NONE    
+   vga_rgb[9]      OUTPUT         L7        LVCMOS25           8            NONE       NONE    
+   vga_rgb[8]      OUTPUT         R5        LVCMOS25           8            NONE       NONE    
+   vga_rgb[7]      OUTPUT         N6        LVCMOS25           8            NONE       NONE    
+   vga_rgb[6]      OUTPUT         N5        LVCMOS25           8            NONE       NONE    
+   vga_rgb[5]      OUTPUT         P5        LVCMOS25           8            NONE       NONE    
+   vga_rgb[4]      OUTPUT         T5        LVCMOS25           8            NONE       NONE    
+   vga_rgb[3]      OUTPUT         D5        LVCMOS25           8            NONE       NONE    
+   vga_rgb[2]      OUTPUT         D6        LVCMOS25           8            NONE       NONE    
+   vga_rgb[1]      OUTPUT         E6        LVCMOS25           8            NONE       NONE    
+   vga_rgb[0]      OUTPUT         F6        LVCMOS25           8            NONE       NONE    
+     vsync         OUTPUT         F7        LVCMOS25           8            NONE       NONE    
+
+Report Hierarchy Area:
++----------------------------------------------------------------------------------------------------------+
+|Instance                            |Module          |le     |lut     |ripple  |seq     |bram    |dsp     |
++----------------------------------------------------------------------------------------------------------+
+|top                                 |TOP             |16208  |14547   |1349    |1024    |11      |6       |
+|  MIN_MAX_inst                      |MIN_MAX         |103    |70      |27      |49      |0       |0       |
+|  My_PLL0                           |PLL0            |0      |0       |0       |0       |0       |0       |
+|  VGA_xians5_inst                   |VGA_xians5      |13773  |13162   |604     |252     |0       |4       |
+|  clk_gen_inst1                     |clk_gen         |0      |0       |0       |0       |0       |0       |
+|  my_Uart_key                       |uart_rx         |66     |61      |5       |41      |0       |0       |
+|  trigger1_inst                     |trigger1        |44     |33      |11      |22      |0       |0       |
+|  u_Fre_ControlWord                 |Fre_ControlWord |522    |294     |170     |135     |0       |0       |
+|    u_Key_Delay                     |Key_Delay       |168    |58      |52      |70      |0       |0       |
+|  u_ROM_Addr_Add                    |ROM_Addr_Add    |76     |25      |15      |48      |0       |0       |
+|  u_Rom_SineData                    |Rom_SineData    |0      |0       |0       |0       |7       |0       |
+|  u_Sel_WaveType                    |Sel_WaveType    |465    |253     |116     |151     |0       |2       |
+|    u_Key_Delay                     |Key_Delay       |160    |64      |52      |60      |0       |0       |
+|    u_Key_Delay_Amp                 |Key_Delay       |159    |55      |52      |59      |0       |0       |
+|  u_Translation                     |Translation     |631    |307     |266     |90      |0       |0       |
+|    u_Key_Delay                     |Key_Delay       |163    |53      |52      |67      |0       |0       |
+|  vga_ctrl_inst                     |VGA_ctrl        |113    |66      |47      |15      |0       |0       |
+|  cw_top                            |CW_TOP_WRAPPER  |382    |250     |81      |204     |0       |0       |
+|    wrapper_cwc_top                 |cwc_top         |382    |250     |81      |204     |0       |0       |
+|      cfg_int_inst                  |cwc_cfg_int     |116    |65      |0       |114     |0       |0       |
+|        reg_inst                    |register        |116    |65      |0       |114     |0       |0       |
+|      trigger_inst                  |trigger         |266    |185     |81      |90      |0       |0       |
+|        bus_inst                    |bus_top         |46     |30      |16      |11      |0       |0       |
+|          BUS_DETECTOR[0]$bus_nodes |bus_det         |46     |30      |16      |11      |0       |0       |
+|        emb_ctrl_inst               |emb_ctrl        |136    |103     |33      |61      |0       |0       |
++----------------------------------------------------------------------------------------------------------+
+
+
+DataNet Average Fanout:
+
+   Index     Fanout     Nets   
+    #1          1       15127  
+    #2          2       8320   
+    #3          3        427   
+    #4          4        173   
+    #5        5-10       596   
+    #6        11-50      265   
+    #7       51-100      30    
+    #8       101-500     39    
+    #9        >500       14    
+  Average     3.07             
+
+RUN-1002 : start command "export_db test_pr.db"
+RUN-1001 : Exported /
+RUN-1001 : Exported flow parameters
+RUN-1001 : Exported libs
+RUN-1001 : Exported entities
+RUN-1001 : Exported ports
+RUN-1001 : Exported pins
+RUN-1001 : Exported instances
+RUN-1001 : Exported nets
+RUN-1001 : Exported buses
+RUN-1001 : Exported models
+RUN-1001 : Exported congestions
+RUN-1001 : Exported violations
+RUN-1001 : Exported IO constraints
+RUN-1001 : Exported Inst constraints
+RUN-1001 : Exported ChipWatcher
+RUN-1003 : finish command "export_db test_pr.db" in  2.982853s wall, 4.750000s user + 0.046875s system = 4.796875s CPU (160.8%)
+
+RUN-1004 : used memory is 1261 MB, reserved memory is 1267 MB, peak memory is 1453 MB
+RUN-1002 : start command "export_bid test_inst.bid"
+PRG-1000 : <!-- HMAC is: c182412f045cc996d7b8fee8b78f3ca822b4846cfacd396c5ab00f25089cfda9 -->
+RUN-1002 : start command "bitgen -bit test.bit"
+BIT-1003 : Start to generate bitstream. 
+BIT-1002 : Init instances with 20 threads.
+BIT-1002 : Init instances completely, inst num: 8262
+BIT-1002 : Init pips with 20 threads.
+BIT-1002 : Init pips completely, net num: 25057, pip num: 172345
+BIT-1002 : Init feedthrough with 20 threads.
+BIT-1002 : Init feedthrough completely, num: 290
+BIT-1003 : Multithreading accelaration with 20 threads.
+BIT-1003 : Generate bitstream completely, there are 3221 valid insts, and 457073 bits set as '1'.
+BIT-1004 : the usercode register value: 00000000001010010010001111011101
+BIT-1004 : PLL setting string = 0110
+BIT-1004 : Generate bits file test.bit.
+RUN-1003 : finish command "bitgen -bit test.bit" in  13.042078s wall, 187.812500s user + 1.609375s system = 189.421875s CPU (1452.4%)
+
+RUN-1004 : used memory is 1299 MB, reserved memory is 1325 MB, peak memory is 1495 MB
+RUN-1002 : start command "backup_run_log run.log ../.logs/phy_1/td_20251101_135528.log"

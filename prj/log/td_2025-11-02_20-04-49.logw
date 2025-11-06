@@ -1,0 +1,33 @@
+============================================================
+   Tang Dynasty, V6.2.168116
+   Copyright (c) 2012-2025 Anlogic Inc.
+   Executable = D:/FPGAgame/TD/bin/td.exe
+   Built at =   16:32:07 Jun 12 2025
+   Run by =     ∑Á“∂√˘¿»
+   Run Date =   Sun Nov  2 20:04:49 2025
+
+   Run on =     LAPTOP-9N835A9K
+============================================================
+USR-6029 WARNING: Database of an earlier version is imported, the hierarchy info import is skipped.
+PRJ-6608 WARNING: Fail to open file D:/FPGAgame/Project/Sum2/Test-3/prj/test_Runs/phy_1/.bitgen_param.f
+PRJ-7002 CRITICAL-WARNING: Load IPC file a error, the IP's generated file D doesn't exist.
+PRJ-7002 CRITICAL-WARNING: Load IPC file a error, the IP's generated file D doesn't exist.
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-8007 ERROR: syntax error near 'end' in VGA_xian5.v(554)
+HDL-8007 ERROR: Verilog 2000 keyword 'end' used in incorrect context in VGA_xian5.v(554)
+HDL-8007 ERROR: syntax error near 'end' in VGA_xian5.v(595)
+HDL-8007 ERROR: Verilog 2000 keyword 'end' used in incorrect context in VGA_xian5.v(595)
+HDL-8007 ERROR: multiple statement function/task without begin/end not supported in this mode of Verilog in VGA_xian5.v(508)
+HDL-8007 ERROR: 'digit_rom' is not declared in VGA_xian5.v(569)
+HDL-8007 ERROR: 'digit_rom' is not declared in VGA_xian5.v(588)
+HDL-8007 ERROR: ignore module module due to previous errors in VGA_xian5.v(1)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)
+HDL-8007 ERROR: 'DAC904' is already declared in DAC/DAC904.v(1)
+HDL-8007 ERROR: unexpected EOF in DAC/DAC904.v(102)
+HDL-5372 WARNING: redeclaration of ANSI port 'rgb_valid' is not allowed in VGA_ctrl.v(36)

@@ -1,0 +1,59 @@
+standard
+***Report Model: TOP Device: EG4S20BG256***
+
+IO Statistics
+#IO                        59
+  #input                   27
+  #output                  32
+  #inout                    0
+
+Gate Statistics
+#Basic gates             5444
+  #and                    426
+  #nand                     0
+  #or                      32
+  #nor                      0
+  #xor                      4
+  #xnor                     0
+  #buf                      0
+  #not                    527
+  #bufif1                   0
+  #MX21                  3187
+  #FADD                     0
+  #DFF                   1268
+  #LATCH                    0
+#MACRO_ADD                965
+#MACRO_EQ                  58
+#MACRO_MULT                 6
+#MACRO_MUX               1723
+#MACRO_OTHERS               9
+
+Report Hierarchy Area:
++---------------------------------------------------------------+
+|Instance              |Module          |gates  |seq    |macros |
++---------------------------------------------------------------+
+|top                   |TOP             |4176   |1268   |1038   |
+|  AD9248_inst         |AD9248          |1      |0      |0      |
+|  MIN_MAX_inst        |MIN_MAX         |6      |80     |6      |
+|  U_DAC               |DAC904          |530    |600    |233    |
+|    My_PLL0           |PLL0            |0      |0      |1      |
+|    Voice_Uart_key    |uart_rx         |30     |43     |9      |
+|    Wifi_Uart_key     |uart_rx         |30     |43     |9      |
+|    u_Fre_ControlWord |Fre_ControlWord |1      |124    |13     |
+|      u_Key_Delay     |Key_Delay       |0      |65     |4      |
+|    u_ROM_Addr_Add    |ROM_Addr_Add    |0      |59     |1      |
+|    u_Rom_SineData    |Rom_SineData    |0      |0      |1      |
+|    u_Sel_WaveType    |Sel_WaveType    |281    |166    |139    |
+|      u_Key_Delay     |Key_Delay       |0      |65     |4      |
+|      u_Key_Delay_Amp |Key_Delay       |0      |65     |4      |
+|    u_Translation     |Translation     |91     |91     |38     |
+|      u_Key_Delay     |Key_Delay       |0      |65     |4      |
+|    u_Wifi_Init       |Wifi_Init       |88     |74     |21     |
+|  VGA_xians5_inst     |VGA_xians5      |2626   |298    |652    |
+|    u_Rom_VGA         |ROM_VGA         |0      |0      |1      |
+|    u_Rom_Word        |ROM_Word        |0      |0      |1      |
+|  clk_gen_inst1       |clk_gen         |0      |0      |1      |
+|  freq1_inst          |freq1           |1001   |244    |128    |
+|  trigger1_inst       |trigger1        |4      |26     |3      |
+|  vga_ctrl_inst       |VGA_ctrl        |7      |20     |15     |
++---------------------------------------------------------------+
